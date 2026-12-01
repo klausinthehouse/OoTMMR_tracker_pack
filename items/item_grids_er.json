@@ -1,0 +1,524 @@
+{
+    "tracker_capture_dungeon": {
+        "type": "container",
+        "content": {
+            "type": "itemgrid",
+            "h_alignment": "center",
+            "item_margin": "1,2",
+            "rows": [
+                [
+                    "OOT_entrance_dungeon_deku",
+                    "OOT_entrance_dungeon_dodongo",
+                    "OOT_entrance_dungeon_jabu"
+                ],
+                [
+                    "OOT_entrance_dungeon_forest",
+                    "OOT_entrance_dungeon_fire",
+                    "OOT_entrance_dungeon_water",                
+                    "OOT_entrance_dungeon_spirit",
+                    "OOT_entrance_dungeon_shadow"        
+                ],
+                [
+                    "OOT_entrance_dungeon_GC",
+                    "OOT_entrance_dungeon_GT"
+                ],
+                [
+                    "OOT_entrance_dungeon_botw",
+                    "OOT_entrance_dungeon_ice",
+                    "OOT_entrance_dungeon_gtg"
+                ],
+                [
+                    "MM_entrance_dungeon_woodfall",
+                    "MM_entrance_dungeon_snowhead",
+                    "MM_entrance_dungeon_greatbay",
+                    "MM_entrance_dungeon_stonetower",
+                    "MM_entrance_dungeon_stonetowerinv",
+                    "MM_entrance_dungeon_moon"
+                ],
+                [
+                    "MM_entrance_dungeon_swamp",
+                    "MM_entrance_dungeon_ocean",
+                    "MM_entrance_dungeon_pirate",                
+                    "MM_entrance_dungeon_secret",
+                    "MM_entrance_dungeon_BTW",
+                    "MM_entrance_dungeon_BTW_back",
+                    "MM_entrance_dungeon_ikana"        
+                ]
+            ]
+        }
+    },
+    "tracker_capture_grottos": {
+        "type": "container",
+        "content": {
+            "type": "itemgrid",
+            "h_alignment": "center",
+            "item_margin": "1,2",
+            "rows": [
+                [
+                    "OOT_entrance_grotto_dm_storm",
+                    "OOT_entrance_grotto_dmc_gen",
+                    "OOT_entrance_grotto_hf_market",
+                    "OOT_entrance_grotto_hf_open",
+                    "OOT_entrance_grotto_hf_se",
+                    "OOT_entrance_grotto_kak_open",
+                    "OOT_entrance_grotto_kf",
+                    "OOT_entrance_grotto_lw_gen",
+                    "OOT_entrance_grotto_zr_gen"
+                ],
+                [
+                    "OOT_entrance_grotto_dc",
+                    "OOT_entrance_grotto_dmc_scrub",
+                    "OOT_entrance_grotto_gc",
+                    "OOT_entrance_grotto_gv_storm", 
+                    "OOT_entrance_grotto_hf_scrub",
+                    "OOT_entrance_grotto_lh",
+                    "OOT_entrance_grotto_llr",
+                    "OOT_entrance_grotto_lw_scrub",
+                    "OOT_entrance_grotto_sfm_scrub",
+                    "OOT_entrance_grotto_zr_storm"
+                ],
+                [                    
+                    "OOT_entrance_grotto_gf",
+                    "OOT_entrance_grotto_hf_fairy",
+                    "OOT_entrance_grotto_sfm_fairy",
+                    "OOT_entrance_grotto_zd",
+                    "OOT_entrance_grotto_zr_fairy"
+                ],
+                [
+                    "OOT_entrance_grotto_dm_cow",               
+                    "OOT_entrance_grotto_hf_gv",
+                    "OOT_entrance_grotto_kak_redead", 
+                    "OOT_entrance_grotto_gy_redead",
+                    "OOT_entrance_grotto_gy_shield",
+                    "OOT_entrance_grotto_gy_royal",
+                    "OOT_entrance_grotto_gy_dampe"             
+                ],
+                [
+                    "OOT_entrance_grotto_cg",
+                    "OOT_entrance_grotto_hf_kak",  
+                    "OOT_entrance_grotto_lw_theater",
+                    "OOT_entrance_grotto_wolfo",
+                    "OOT_entrance_grotto_hf_dive",
+                    "OOT_entrance_grotto_gv_octo"                     
+                ],
+                [              
+                    "MM_entrance_grotto_gb_fisher",
+                    "MM_entrance_grotto_tf_grass",
+                    "MM_entrance_grotto_ic",
+                    "MM_entrance_grotto_ic_path",      
+                    "MM_entrance_grotto_igy_circle",
+                    "MM_entrance_grotto_mv",
+                    "MM_entrance_grotto_tf_pillar",
+                    "MM_entrance_grotto_ss_path",
+                    "MM_entrance_grotto_ss",
+                    "MM_entrance_grotto_shpath",                
+                    "MM_entrance_grotto_ti_ramp",
+                    "MM_entrance_grotto_wom",  
+                    "MM_entrance_grotto_zc"
+                ],
+                [
+                    "MM_entrance_grotto_tf_dodongo",
+                    "MM_entrance_grotto_tf_fence",
+                    "MM_entrance_grotto_tf_peahat",
+                    "MM_entrance_grotto_tf_scrub",
+                    "MM_entrance_grotto_ti_ice"
+                ],
+                [                
+                    "MM_entrance_grotto_tf_egos", 
+                    "MM_entrance_grotto_tf_ngos",
+                    "MM_entrance_grotto_tf_wgos",  
+                    "MM_entrance_grotto_tf_sgos"   
+                ],
+                [
+                    "MM_entrance_grotto_ct",
+                    "MM_entrance_grotto_dp_bean",  
+                    "MM_entrance_grotto_dpjp_baba",
+                    "MM_entrance_grotto_dpjp_climb"
+                ],
+                [
+                    "MM_entrance_grotto_tf_cow",
+                    "MM_entrance_grotto_gb_cow",
+                    "MM_entrance_grotto_igy_grave1",
+                    "MM_entrance_grotto_igy_grave2",
+                    "MM_entrance_grotto_igy_grave3"
+                ]
+            ]
+        }
+    },
+    "tracker_capture_boss": {
+        "type": "container",
+        "content": {
+            "type": "itemgrid",
+            "h_alignment": "center",
+            "item_margin": "1,2",
+            "rows": [
+                [
+                    "OOT_entrance_boss_gohma",
+                    "OOT_entrance_boss_kingd",
+                    "OOT_entrance_boss_barinade"
+                ],
+                [
+                    "OOT_entrance_boss_phantom",
+                    "OOT_entrance_boss_volvagia",
+                    "OOT_entrance_boss_morpha",                
+                    "OOT_entrance_boss_bongo",
+                    "OOT_entrance_boss_twinrova"        
+                ],
+                [
+                    "MM_entrance_boss_odolwa",
+                    "MM_entrance_boss_goht",
+                    "MM_entrance_boss_gyorg",
+                    "MM_entrance_boss_igos",
+                    "MM_entrance_boss_twinmold"       
+                ]
+            ]
+        }
+    },
+    "tracker_capture_interior": {
+        "type": "container",
+        "content": {
+            "type": "itemgrid",
+            "h_alignment": "center",
+            "item_margin": "1,2",
+            "rows": [
+                [
+                    "OOT_entrance_interior_kf_home",
+                    "OOT_entrance_interior_kf_kia",
+                    "OOT_entrance_interior_kf_mido",
+                    "OOT_entrance_interior_kf_saria",
+                    "OOT_entrance_interior_kf_twin"                    
+                ],
+                [
+                    "OOT_entrance_interior_hm_guard",
+                    "OOT_entrance_interior_hm_shoot",
+                    "OOT_entrance_interior_hm_bowl",
+                    "OOT_entrance_interior_hm_chest",
+                    "OOT_entrance_interior_hm_alley",
+                    "OOT_entrance_interior_hm_doglady",
+                    "OOT_entrance_interior_hm_tot"                    
+                ],
+                [               
+                    "OOT_entrance_interior_kak_house",
+                    "OOT_entrance_interior_kak_impa",
+                    "OOT_entrance_interior_kak_impa_back",
+                    "OOT_entrance_interior_kak_shoot",
+                    "OOT_entrance_interior_kak_skull",
+                    "OOT_entrance_interior_kak_windmill",
+                    "OOT_entrance_interior_kak_witch",
+                    "OOT_entrance_interior_gy_hut"
+                ],
+                [
+                    "OOT_entrance_interior_llr_house",
+                    "OOT_entrance_interior_llr_silo",
+                    "OOT_entrance_interior_llr_stable",
+                    "OOT_entrance_interior_lh_fish",
+                    "OOT_entrance_interior_lh_lab",                    
+                    "OOT_entrance_interior_gv_tent"                       
+                ],
+                [
+                    "OOT_entrance_interior_hm_bomb",
+                    "OOT_entrance_interior_kf_shop",
+                    "OOT_entrance_interior_hm_bazaar",
+                    "OOT_entrance_interior_hm_potion",     
+                    "OOT_entrance_interior_kak_bazaar",
+                    "OOT_entrance_interior_kak_potion",
+                    "OOT_entrance_interior_gc_shop",
+                    "OOT_entrance_interior_zd_shop"                    
+                ],
+                [                
+                    "OOT_entrance_interior_cg_fairy",
+                    "OOT_entrance_interior_dm_fairy",
+                    "OOT_entrance_interior_dmc_fairy",
+                    "OOT_entrance_interior_zf_fairy", 
+                    "OOT_entrance_interior_dc_fairy",
+                    "OOT_entrance_interior_ogc_fairy"
+                ],
+                [          
+                    "MM_entrance_interior_ct_mayor",
+                    "MM_entrance_interior_ct_milk",
+                    "MM_entrance_interior_ct_chest",                                 
+                    "MM_entrance_interior_ct_hd",
+                    "MM_entrance_interior_ct_inn",
+                    "MM_entrance_interior_ct_shoot",  
+                    "MM_entrance_interior_ct_post",
+                    "MM_entrance_interior_ct_sword",                    
+                    "MM_entrance_interior_ct_lottery",
+                    "MM_entrance_interior_ct_kafei",
+                    "MM_entrance_interior_kafei_tele"
+                ],
+                [
+                    "MM_entrance_interior_ss_shoot",
+                    "MM_entrance_interior_ss_touri",
+                    "MM_entrance_interior_dp_monkey",
+                    "MM_entrance_interior_dp_throne",
+                    "MM_entrance_interior_dp_race"
+                ],
+                [   
+                    "MM_entrance_interior_tf_obs",
+                    "MM_entrance_interior_obs_tele",
+                    "MM_entrance_interior_rr_cucco",
+                    "MM_entrance_interior_rr_dog",
+                    "MM_entrance_interior_rr_house",
+                    "MM_entrance_interior_rr_stable"
+                    
+                ],
+                [
+                    "MM_entrance_interior_mv_smith",
+                    "MM_entrance_interior_mv_gy",
+                    "MM_entrance_interior_ti_race",
+                    "MM_entrance_interior_gv_island",
+                    "MM_entrance_interior_gv_shrine"
+                ],
+                [
+                    "MM_entrance_interior_gb_fisher",
+                    "MM_entrance_interior_gb_lab",                    
+                    "MM_entrance_interior_zc_beaver",                   
+                    "MM_entrance_interior_pf_sewer",
+                    "MM_entrance_interior_pf_lookout",
+                    "MM_entrance_interior_pf_tele"
+                ],
+                [
+                    "MM_entrance_interior_zh_tijo",
+                    "MM_entrance_interior_zh_japas",
+                    "MM_entrance_interior_zh_evan", 
+                    "MM_entrance_interior_zh_lulu"    
+                ],
+                [   
+                    "MM_entrance_interior_ic_music",
+                    "MM_entrance_interior_ic_poe",
+                    "MM_entrance_interior_ic_spring"                   
+                ],                      
+                [       
+                    "MM_entrance_interior_ct_bomb",
+                    "MM_entrance_interior_ct_shop",
+                    "MM_entrance_interior_ct_curio", 
+                    "MM_entrance_interior_ss_shop",                 
+                    "MM_entrance_interior_gs_shop", 
+                    "MM_entrance_interior_zh_shop" 
+                ],
+                [   
+                    "MM_entrance_interior_ct_fairy",
+                    "MM_entrance_interior_wf_fairy",                      
+                    "MM_entrance_interior_sh_fairy",
+                    "MM_entrance_interior_zc_fairy",           
+                    "MM_entrance_interior_ic_fairy"
+                ]    
+            ]
+        }
+    },
+    "tracker_capture_overworld": {
+        "type": "container",
+        "content": {
+            "type": "itemgrid",
+            "h_alignment": "center",
+            "item_margin": "1,2",
+            "rows": [
+                [
+                    "OOT_entrance_overworld_kf",
+                    "OOT_entrance_overworld_lw",
+                    "OOT_entrance_overworld_lw_bridge",
+                    "OOT_entrance_overworld_sfm",
+                    "OOT_entrance_overworld_sfm_back"                   
+                ],
+                [
+                    "OOT_entrance_overworld_hf",
+                    "OOT_entrance_overworld_llr",
+                    "OOT_entrance_overworld_market",
+                    "OOT_entrance_overworld_market_alley",
+                    "OOT_entrance_overworld_market_front",
+                    "OOT_entrance_overworld_market_tot",
+                    "OOT_entrance_overworld_cg"                      
+                ],
+                [
+                    "OOT_entrance_overworld_kak",
+                    "OOT_entrance_overworld_kak_fence",
+                    "OOT_entrance_overworld_kak_gy"
+                ],
+                [
+                    "OOT_entrance_overworld_dm_path",
+                    "OOT_entrance_overworld_dm_smt",
+                    "OOT_entrance_overworld_gc",
+                    "OOT_entrance_overworld_gc_back",
+                    "OOT_entrance_overworld_gc_sc",
+                    "OOT_entrance_overworld_dmc_lwr",
+                    "OOT_entrance_overworld_dmc_upr"
+                ],
+                [
+                    "OOT_entrance_overworld_lh",
+                    "OOT_entrance_overworld_lh_pond",
+                    "OOT_entrance_overworld_zr",
+                    "OOT_entrance_overworld_zr_back",
+                    "OOT_entrance_overworld_zd",
+                    "OOT_entrance_overworld_zd_back",
+                    "OOT_entrance_overworld_zf"
+                ],
+                [
+                    "OOT_entrance_overworld_gv_front",
+                    "OOT_entrance_overworld_gv_back",
+                    "OOT_entrance_overworld_gf",
+                    "OOT_entrance_overworld_wasteland" ,
+                    "OOT_entrance_overworld_dc"
+                ],
+                [
+                    "MM_entrance_overworld_ss",
+                    "MM_entrance_overworld_ss_back",
+                    "MM_entrance_overworld_ss_path",
+                    "MM_entrance_overworld_wom",
+                    "MM_entrance_overworld_dp",
+                    "MM_entrance_overworld_wf"
+                ],
+                [
+                    "MM_entrance_overworld_ct_n",
+                    "MM_entrance_overworld_ct_s",
+                    "MM_entrance_overworld_ct_w",
+                    "MM_entrance_overworld_ct_e",
+                    "MM_entrance_overworld_ct_pool",
+                    "MM_entrance_overworld_tf",
+                    "MM_entrance_overworld_tf_obs",
+                    "MM_entrance_overworld_tf_n",
+                    "MM_entrance_overworld_tf_w"
+                ],
+                [
+                    "MM_entrance_overworld_mr",
+                    "MM_entrance_overworld_mr_back",
+                    "MM_entrance_overworld_mr_gorman",
+                    "MM_entrance_overworld_rr"
+                ],
+                [
+                    "MM_entrance_overworld_mv_path",
+                    "MM_entrance_overworld_mv_path_back",
+                    "MM_entrance_overworld_mv",
+                    "MM_entrance_overworld_ti",
+                    "MM_entrance_overworld_gv",
+                    "MM_entrance_overworld_sh_path",
+                    "MM_entrance_overworld_sh_path_back",
+                    "MM_entrance_overworld_sh"
+                ],
+                [
+                    "MM_entrance_overworld_gb",
+                    "MM_entrance_overworld_gb_lab",
+                    "MM_entrance_overworld_gb_ledge",
+                    "MM_entrance_overworld_zc",
+                    "MM_entrance_overworld_zh",
+                    "MM_entrance_overworld_zh_back"
+                ],
+                [
+                    "MM_entrance_overworld_ic_path_back",
+                    "MM_entrance_overworld_ic_path_front",
+                    "MM_entrance_overworld_ic_path_upr",
+                    "MM_entrance_overworld_igy",
+                    "MM_entrance_overworld_ic_lwr",
+                    "MM_entrance_overworld_ic_upr",
+                    "MM_entrance_overworld_st",
+                    "MM_entrance_overworld_st_inv"
+                ]
+            ]
+        }
+    },
+    "tracker_capture_warp": {
+        "type": "container",
+        "content": {
+            "type": "itemgrid",
+            "h_alignment": "center",
+            "item_margin": "1,2",
+            "rows": [
+                [
+                    "OOT_entrance_song_minuet",
+                    "OOT_entrance_song_bolero",
+                    "OOT_entrance_song_serenade",
+                    "OOT_entrance_song_requiem",
+                    "OOT_entrance_song_nocturne",
+                    "OOT_entrance_song_prelude"
+                ],
+                [
+                    "MM_entrance_owl_town",                    
+                    "MM_entrance_owl_swmp",                     
+                    "MM_entrance_owl_wood",
+                    "MM_entrance_owl_milk",
+                    "MM_entrance_owl_mtn"
+                ],
+                [      
+                    "MM_entrance_owl_snow",         
+                    "MM_entrance_owl_bay",
+                    "MM_entrance_owl_cape",
+                    "MM_entrance_owl_ikana",
+                    "MM_entrance_owl_stone" 
+                ]
+            ]
+        }
+    },    
+    "tracker_capture_Songevents_OOT": {
+        "type": "container",
+        "content": {
+            "type": "itemgrid",
+            "h_alignment": "center",
+            "item_margin": "1,2",
+            "rows": [
+                [
+                    "OOT_songevents_song_zelda",
+                    "OOT_songevents_song_epona",
+                    "OOT_songevents_song_saria",
+                    "OOT_songevents_song_sun",
+                    "OOT_songevents_song_time",
+                    "OOT_songevents_song_storms"
+                ],
+                [
+                    "OOT_songevents_song_minuet",
+                    "OOT_songevents_song_bolero",
+                    "OOT_songevents_song_serenade",
+                    "OOT_songevents_song_requiem",
+                    "OOT_songevents_song_nocturne",
+                    "OOT_songevents_song_prelude"
+                ],
+                [
+                    "OOT_songevents_song_healing",
+                    "OOT_songevents_song_soaring",
+                    "OOT_songevents_song_oath"
+                ],
+                [                    
+                    "OOT_songevents_song_sonata",
+                    "OOT_songevents_song_lullaby",
+                    "OOT_songevents_song_bossanova",
+                    "OOT_songevents_song_elegy"
+                ]
+            ]
+        }
+    },    
+    "tracker_capture_Songevents_MM": {
+        "type": "container",
+        "content": {
+            "type": "itemgrid",
+            "h_alignment": "center",
+            "item_margin": "1,2",
+            "rows": [
+                [
+                    "MM_songevents_song_zelda",
+                    "MM_songevents_song_epona",
+                    "MM_songevents_song_saria",
+                    "MM_songevents_song_sun",
+                    "MM_songevents_song_time",
+                    "MM_songevents_song_storms"
+                ],
+                [
+                    "MM_songevents_song_minuet",
+                    "MM_songevents_song_bolero",
+                    "MM_songevents_song_serenade",
+                    "MM_songevents_song_requiem",
+                    "MM_songevents_song_nocturne",
+                    "MM_songevents_song_prelude"
+                ],
+                [
+                    "MM_songevents_song_healing",
+                    "MM_songevents_song_soaring",
+                    "MM_songevents_song_oath"
+                ],
+                [                    
+                    "MM_songevents_song_sonata",
+                    "MM_songevents_song_lullaby",
+                    "MM_songevents_song_bossanova",
+                    "MM_songevents_song_elegy"
+                ]
+            ]
+        }
+    }
+}
