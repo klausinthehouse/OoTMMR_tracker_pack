@@ -689,8 +689,8 @@
         "item_count": 1
       },
       {
-        "name": "Main Room Webbed Pot Upper",
-        "short_name": "Web Covered Pot Upper",
+        "name": "Main Room Webbed Vase Upper",
+        "short_name": "Web Covered Vase Upper",
         "chest_unopened_img": "images/system/skulltula_token.png",
         "chest_opened_img": "images/system/skulltula_token_gray.png",
         "access_rules": [
@@ -702,8 +702,8 @@
         "item_count": 1
       },
       {
-        "name": "Main Room Pot Upper",
-        "short_name": "Pot Main Room",
+        "name": "Main Room Vase Upper",
+        "short_name": "Vase Main Room",
         "chest_unopened_img": "images/system/skulltula_token.png",
         "chest_opened_img": "images/system/skulltula_token_gray.png",
         "access_rules": [
@@ -1086,7 +1086,7 @@
       },
       {
         "name": "Colored Mask Room Vase",
-        "short_name": "Mask Room Pot",
+        "short_name": "Mask Room Vase",
         "chest_unopened_img": "images/system/skulltula_token.png",
         "access_rules": [
           "$mm|Ocean Skulltula Colored Skulls Pot"
@@ -1130,7 +1130,7 @@
     ]
   },
   {
-    "name": "Pirate Fortress",
+    "name": "Pirate Fortress Exterior",
     "chest_unopened_img": "images/system/chest_brown_closed.png",
     "chest_opened_img": "images/system/chest_brown_open.png",
     "sections": [
@@ -1141,6 +1141,34 @@
         ],
         "item_count": 3
       },
+      {
+        "name": "Barrel on Balcony",
+        "short_name": "Outside Barrel",
+        "chest_unopened_img": "images/system/Barrel.png",
+        "chest_opened_img": "images/system/Barrel_grey.png",
+        "access_rules": [
+          "$mm|Pirate Fortress Entrance Barrel"
+        ],
+        "visibility_rules": [
+          "setting_shuffleBarrel_overworld"
+        ],
+        "item_count": 1
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "termina",
+        "x": 357,
+        "y": 139,
+        "size": 20
+      }
+    ]
+  },
+  {
+    "name": "Pirate Fortress Sewers",
+    "chest_unopened_img": "images/system/chest_brown_closed.png",
+    "chest_opened_img": "images/system/chest_brown_open.png",
+    "sections": [
       {
         "name": "PF Underwater Maze Chest",
         "access_rules": [
@@ -1336,7 +1364,22 @@
           "setting_shuffleBarrel_dungeon"
         ],
         "item_count": 5
-      },
+      }
+    ],
+    "map_locations": [
+      {
+        "map": "termina",
+        "x": 395,
+        "y": 103,
+        "size": 20
+      }
+    ]
+  },
+  {
+    "name": "Pirate Fortress",
+    "chest_unopened_img": "images/system/chest_brown_closed.png",
+    "chest_opened_img": "images/system/chest_brown_open.png",
+    "sections": [
       {
         "name": "PF Crates",
         "short_name": "Crates",
@@ -1540,26 +1583,13 @@
           "$mm_event_raw|ZORA_EGGS_TREASURE_ROOM"
         ],
         "hosted_item": "EVENT_MM_ZORA_EGGS_TREASURE_ROOM"
-      },
-      {
-        "name": "Barrel on Balcony",
-        "short_name": "Outside Barrel",
-        "chest_unopened_img": "images/system/Barrel.png",
-        "chest_opened_img": "images/system/Barrel_grey.png",
-        "access_rules": [
-          "$mm|Pirate Fortress Entrance Barrel"
-        ],
-        "visibility_rules": [
-          "setting_shuffleBarrel_overworld"
-        ],
-        "item_count": 1
       }
     ],
     "map_locations": [
       {
         "map": "termina",
-        "x": 357,
-        "y": 165,
+        "x": 365,
+        "y": 55,
         "size": 20
       }
     ]
@@ -1747,40 +1777,6 @@
     "short_name": "Ikana Castle",
     "sections": [
       {
-        "name": "Outside Entrance Grass",
-        "short_name": "Outside",
-        "chest_unopened_img": "images/MM_Grass.png",
-        "chest_opened_img": "images/GrassGreyscale.png",
-        "access_rules": [
-          "$mm|Ancient Castle of Ikana Grass 01"
-        ],
-        "visibility_rules": [
-          "setting_shuffleGrassMm_dungeon"
-        ],
-        "item_count": 12
-      },
-      {
-        "name": "Outside Entrance Pot",
-        "access_rules": [
-          "$mm|Ancient Castle of Ikana Pot Exterior"
-        ],
-        "visibility_rules": [
-          "setting_shufflePotsMm_dungeon"
-        ],
-        "chest_unopened_img": "images/pot.png",
-        "chest_opened_img": "images/pot_grey.png",
-        "item_count": 1
-      },
-      {
-        "name": "Castle PoH",
-        "chest_unopened_img": "images/system/heartpiece.png",
-        "chest_opened_img": "images/system/heartpiece_grey.png",
-        "access_rules": [
-          "$mm|Ancient Castle of Ikana HP"
-        ],
-        "item_count": 1
-      },
-      {
         "name": "Entrance Pots",
         "access_rules": [
           "$mm|Ancient Castle of Ikana Pot Entrance 1"
@@ -1878,7 +1874,7 @@
     "map_locations": [
       {
         "map": "termina",
-        "x": 926,
+        "x": 936,
         "y": 320,
         "size": 19
       }
