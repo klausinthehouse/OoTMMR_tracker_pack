@@ -1,9 +1,9 @@
-﻿{
+{
   "name": "OoTMM Randomizer - Map and Item Tracker",
   "game_name": "OOTMM Randomizer",
   "package_version": "29.0.1",
-  "package_uid": "ootmmrando_overworldmap_jupiterfire",
-  "author": "Jupiterfire, wbsch, KlausintheHouse",
+  "package_uid": "OoTMMR_Kombotracker_KITH",
+  "author": "KlausintheHouse, Jupiterfire, wbsch,",
   "variants": {
     "standard": {
       "display_name": "Map Tracker"
