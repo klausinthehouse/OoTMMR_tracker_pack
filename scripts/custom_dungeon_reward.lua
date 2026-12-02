@@ -41,7 +41,7 @@ local rewards = {
   "oot_medallion_light",
   "mm_remains_odolwa",
   "mm_remains_gyorg",
-  "mm_remains_goth",
+  "mm_remains_goht",
   "mm_remains_twinmold"
 }
 
