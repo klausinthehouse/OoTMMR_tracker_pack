@@ -1477,11 +1477,11 @@ function _oot_logic()
 	end
 
 	function is_day()
-		return oot_time('day') or can_play_sun()
+		return (setting('daynight', 'false') or setting('daynight', 'day') or (setting('daynight', 'night') and has('CLOCK'))) and oot_time('day') or can_play_sun()
 	end
 
 	function is_night()
-		return oot_time('night') or can_play_sun()
+		return (setting('daynight', 'false') or setting('daynight', 'night') or (setting('daynight', 'day') and has('CLOCK'))) and oot_time('night') or can_play_sun()
 	end
 
 	function is_dusk()
