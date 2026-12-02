@@ -962,6 +962,12 @@
     ]
   },
   {
+    "name": "Clock (Day-Night Cycle)",
+    "type": "toggle",
+    "img": "images/clock.png",
+    "codes": "OOT_CLOCK"
+  },
+  {
     "name": "Double Defense",
     "type": "toggle",
     "img": "images/DD.png",
