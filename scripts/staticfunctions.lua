@@ -269,9 +269,11 @@ end
 
 -- Connect OoT and MM for the default OoTMM experience (ignoring the "games" setting):
 OOTMM.oot.state.override_place_attribute("Market", "exits", "Market Mask Shop", nil)
-OOTMM.oot.state.override_place_attribute("Market", "exits", "MM Clock Town From Clock Tower", "is_child() and (is_day() or setting('openMaskShop'))")
+OOTMM.oot.state.override_place_attribute("Market", "exits", "MM Clock Town From Clock Tower", "is_child() and (is_day() or setting('openMaskShop')) and not setting('entrance', 'gameswitch')")
 OOTMM.mm.state.override_place_attribute("Clock Town Near Clock Tower", "exits", "Clock Tower", nil)
-OOTMM.mm.state.override_place_attribute("Clock Town Near Clock Tower", "exits", "OOT Market", "true")
+OOTMM.mm.state.override_place_attribute("Clock Town Near Clock Tower", "exits", "OOT Market", "not setting('entrance', 'gameswitch')")
+OOTMM.oot.state.override_place_attribute("SPAWN", "exits", "MAJORA ACCESS", nil)
+OOTMM.oot.state.override_place_attribute("SPAWN", "exits", "MM ENTRANCE RANDOMIZER", "er_enabled()")
 
 -- Prepare local copies of the original logic so we can reset later for MQ and/or ER
 OOTMM.original_logic = {}
