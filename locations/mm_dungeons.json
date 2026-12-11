@@ -1849,12 +1849,254 @@
         "item_count": 4
       },      
       {
+        "name": "Gohma's Lair Grass",
+        "short_name": "Gohma",
+        "access_rules": [
+          "$oot|Deku Tree Boss Grass 1"
+        ],
+        "visibility_rules": [
+          "setting_shuffleGrassOot_dungeon,OOT_BOSSPICK12_GOHMA"
+        ],
+        "chest_unopened_img": "images/MM_Grass.png",
+        "chest_opened_img": "images/GrassGreyscale.png",
+        "item_count": 8
+      },
+      {
+        "name": "Queen Gohma",
+        "access_rules": [
+          "$oot|Deku Tree Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK12_GOHMA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Boss Room Chest",
+        "short_name": "Boss Room",
+        "access_rules": [
+          "$oot|Dodongo Cavern Boss Chest"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK12_DODONGO"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "King Dodongo",
+        "access_rules": [
+          "$oot|Dodongo Cavern Boss Container"
+          ],
+        "visibility_rules": [
+          "OOT_BOSSPICK12_DODONGO"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Pots Boss Room",
+        "short_name": "Boss Room",
+        "access_rules": [
+          "$oot|Jabu-Jabu Boss Pot 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsOot_dungeon,OOT_BOSSPICK12_BARINADE"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 6
+      },
+      {
+        "name": "Barinade",
+        "access_rules": [
+          "$oot|Jabu-Jabu Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK12_BARINADE"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Phantom Ganon",
+        "access_rules": [
+          "$oot|Forest Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK12_PHANTOM"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Volvagia",
+        "access_rules": [
+          "$oot|Fire Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK12_VOLVAGIA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Morpha",
+        "access_rules": [
+          "$oot|Water Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK12_MORPHA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Bongo Bongo",
+        "access_rules": [
+          "$oot|Shadow Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK12_BONGO"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Twinrova",
+        "access_rules": [
+          "$oot|Spirit Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK12_TWINROVA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Boss Room Grass",
+        "short_name": "Boss Room",
+        "chest_unopened_img": "images/MM_Grass.png",
+        "chest_opened_img": "images/GrassGreyscale.png",
+        "access_rules": [
+          "$mm|Woodfall Temple Boss Grass 01"
+        ],
+        "visibility_rules": [
+          "setting_shuffleGrassMm_dungeon,MM_BOSSPICK12_ODOLWA"
+        ],
+        "item_count": 16
+      },
+      {
+        "name": "Odolwa",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Woodfall Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK12_ODOLWA"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Boss Room Early Pots",
+        "access_rules": [
+          "$mm|Snowhead Temple Boss Pot Early 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK12_GOHT"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Boss Room Later Pots",
+        "access_rules": [
+          "$mm|Snowhead Temple Boss Pot 01"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK12_GOHT"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 10
+      },
+      {
+        "name": "Goht",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Snowhead Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK12_GOHT"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Gyorg",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Great Bay Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK12_GYORG"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Gyorg Surface Pots",
+        "access_rules": [
+          "$mm|Great Bay Temple Boss Pot 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK12_GYORG"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Gyorg Underwater Pots",
+        "access_rules": [
+          "$mm|Great Bay Temple Boss Pot Underwater 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK12_GYORG"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Twinmold",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Stone Tower Temple Inverted Boss HC"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK12_TWINMOLD"
+        ],
+        "item_count": 1
+      },      
+      {
         "name": "Boss Room Pots",
         "access_rules": [
           "$mm|Ancient Castle of Ikana Boss Pot 5"
         ],
         "visibility_rules": [
-          "setting_shufflePotsMm_dungeon"
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK12_IGOS"
         ],
         "chest_unopened_img": "images/pot.png",
         "chest_opened_img": "images/pot_grey.png",
@@ -1868,7 +2110,17 @@
           "$mm|Ancient Castle of Ikana Song Emptiness",
           "{MM_gossip_stone}"
         ],
+        "visibility_rules": [
+          "MM_BOSSPICK12_IGOS"
+        ],
         "item_count": 1
+      },
+      {
+        "name": "Shuffled Boss",
+        "hosted_item": "OOT_BOSSPICK12_GOHMA",               
+        "visibility_rules": [
+          "setting_entrance_Boss"
+        ]                
       }      
     ],
     "map_locations": [
@@ -2759,6 +3011,139 @@
         "chest_unopened_img": "images/pot.png",
         "chest_opened_img": "images/pot_grey.png",
         "item_count": 2
+      },      
+      {
+        "name": "Gohma's Lair Grass",
+        "short_name": "Gohma",
+        "access_rules": [
+          "$oot|Deku Tree Boss Grass 1"
+        ],
+        "visibility_rules": [
+          "setting_shuffleGrassOot_dungeon,OOT_BOSSPICK8_GOHMA"
+        ],
+        "chest_unopened_img": "images/MM_Grass.png",
+        "chest_opened_img": "images/GrassGreyscale.png",
+        "item_count": 8
+      },
+      {
+        "name": "Queen Gohma",
+        "access_rules": [
+          "$oot|Deku Tree Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK8_GOHMA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Boss Room Chest",
+        "short_name": "Boss Room",
+        "access_rules": [
+          "$oot|Dodongo Cavern Boss Chest"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK8_DODONGO"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "King Dodongo",
+        "access_rules": [
+          "$oot|Dodongo Cavern Boss Container"
+          ],
+        "visibility_rules": [
+          "OOT_BOSSPICK8_DODONGO"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Pots Boss Room",
+        "short_name": "Boss Room",
+        "access_rules": [
+          "$oot|Jabu-Jabu Boss Pot 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsOot_dungeon,OOT_BOSSPICK8_BARINADE"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 6
+      },
+      {
+        "name": "Barinade",
+        "access_rules": [
+          "$oot|Jabu-Jabu Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK8_BARINADE"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Phantom Ganon",
+        "access_rules": [
+          "$oot|Forest Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK8_PHANTOM"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Volvagia",
+        "access_rules": [
+          "$oot|Fire Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK8_VOLVAGIA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Morpha",
+        "access_rules": [
+          "$oot|Water Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK8_MORPHA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Bongo Bongo",
+        "access_rules": [
+          "$oot|Shadow Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK8_BONGO"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Twinrova",
+        "access_rules": [
+          "$oot|Spirit Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK8_TWINROVA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
       },
       {
         "name": "Boss Room Grass",
@@ -2769,7 +3154,7 @@
           "$mm|Woodfall Temple Boss Grass 01"
         ],
         "visibility_rules": [
-          "setting_shuffleGrassMm_dungeon"
+          "setting_shuffleGrassMm_dungeon,MM_BOSSPICK8_ODOLWA"
         ],
         "item_count": 16
       },
@@ -2780,9 +3165,127 @@
         "access_rules": [
           "$mm|Woodfall Temple Boss Container"
         ],
+        "visibility_rules": [
+          "MM_BOSSPICK8_ODOLWA"
+        ],
         "item_count": 1
-      }
-      
+      },
+      {
+        "name": "Boss Room Early Pots",
+        "access_rules": [
+          "$mm|Snowhead Temple Boss Pot Early 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK8_GOHT"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Boss Room Later Pots",
+        "access_rules": [
+          "$mm|Snowhead Temple Boss Pot 01"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK8_GOHT"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 10
+      },
+      {
+        "name": "Goht",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Snowhead Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK8_GOHT"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Gyorg",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Great Bay Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK8_GYORG"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Gyorg Surface Pots",
+        "access_rules": [
+          "$mm|Great Bay Temple Boss Pot 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK8_GYORG"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Gyorg Underwater Pots",
+        "access_rules": [
+          "$mm|Great Bay Temple Boss Pot Underwater 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK8_GYORG"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Twinmold",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Stone Tower Temple Inverted Boss HC"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK8_TWINMOLD"
+        ],
+        "item_count": 1
+      },      
+      {
+        "name": "Boss Room Pots",
+        "access_rules": [
+          "$mm|Ancient Castle of Ikana Boss Pot 5"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK8_IGOS"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Defeat Igos Du Ikana",
+        "chest_unopened_img": "images/system/unknownsong.png",
+        "chest_opened_img": "images/system/unknownsong_check.png",
+        "access_rules": [
+          "$mm|Ancient Castle of Ikana Song Emptiness",
+          "{MM_gossip_stone}"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK8_IGOS"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Shuffled Boss",
+        "hosted_item": "OOT_BOSSPICK8_GOHMA",               
+        "visibility_rules": [
+          "setting_entrance_Boss"
+        ]                
+      }      
     ],
     "map_locations": [
       {
@@ -3378,6 +3881,200 @@
         "chest_unopened_img": "images/pot.png",
         "chest_opened_img": "images/pot_grey.png",
         "item_count": 8
+      },      
+      {
+        "name": "Gohma's Lair Grass",
+        "short_name": "Gohma",
+        "access_rules": [
+          "$oot|Deku Tree Boss Grass 1"
+        ],
+        "visibility_rules": [
+          "setting_shuffleGrassOot_dungeon,OOT_BOSSPICK10_GOHMA"
+        ],
+        "chest_unopened_img": "images/MM_Grass.png",
+        "chest_opened_img": "images/GrassGreyscale.png",
+        "item_count": 8
+      },
+      {
+        "name": "Queen Gohma",
+        "access_rules": [
+          "$oot|Deku Tree Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK10_GOHMA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Boss Room Chest",
+        "short_name": "Boss Room",
+        "access_rules": [
+          "$oot|Dodongo Cavern Boss Chest"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK10_DODONGO"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "King Dodongo",
+        "access_rules": [
+          "$oot|Dodongo Cavern Boss Container"
+          ],
+        "visibility_rules": [
+          "OOT_BOSSPICK10_DODONGO"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Pots Boss Room",
+        "short_name": "Boss Room",
+        "access_rules": [
+          "$oot|Jabu-Jabu Boss Pot 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsOot_dungeon,OOT_BOSSPICK10_BARINADE"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 6
+      },
+      {
+        "name": "Barinade",
+        "access_rules": [
+          "$oot|Jabu-Jabu Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK10_BARINADE"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Phantom Ganon",
+        "access_rules": [
+          "$oot|Forest Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK10_PHANTOM"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Volvagia",
+        "access_rules": [
+          "$oot|Fire Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK10_VOLVAGIA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Morpha",
+        "access_rules": [
+          "$oot|Water Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK10_MORPHA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Bongo Bongo",
+        "access_rules": [
+          "$oot|Shadow Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK10_BONGO"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Twinrova",
+        "access_rules": [
+          "$oot|Spirit Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK10_TWINROVA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Boss Room Grass",
+        "short_name": "Boss Room",
+        "chest_unopened_img": "images/MM_Grass.png",
+        "chest_opened_img": "images/GrassGreyscale.png",
+        "access_rules": [
+          "$mm|Woodfall Temple Boss Grass 01"
+        ],
+        "visibility_rules": [
+          "setting_shuffleGrassMm_dungeon,MM_BOSSPICK10_ODOLWA"
+        ],
+        "item_count": 16
+      },
+      {
+        "name": "Odolwa",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Woodfall Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK10_ODOLWA"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Boss Room Early Pots",
+        "access_rules": [
+          "$mm|Snowhead Temple Boss Pot Early 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK10_GOHT"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Boss Room Later Pots",
+        "access_rules": [
+          "$mm|Snowhead Temple Boss Pot 01"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK10_GOHT"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 10
+      },
+      {
+        "name": "Goht",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Snowhead Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK10_GOHT"
+        ],
+        "item_count": 1
       },
       {
         "name": "Gyorg",
@@ -3385,6 +4082,9 @@
         "chest_opened_img": "images/system/heartcontainer_grey.png",
         "access_rules": [
           "$mm|Great Bay Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK10_GYORG"
         ],
         "item_count": 1
       },
@@ -3394,7 +4094,7 @@
           "$mm|Great Bay Temple Boss Pot 1"
         ],
         "visibility_rules": [
-          "setting_shufflePotsMm_dungeon"
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK10_GYORG"
         ],
         "chest_unopened_img": "images/pot.png",
         "chest_opened_img": "images/pot_grey.png",
@@ -3406,11 +4106,55 @@
           "$mm|Great Bay Temple Boss Pot Underwater 1"
         ],
         "visibility_rules": [
-          "setting_shufflePotsMm_dungeon"
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK10_GYORG"
         ],
         "chest_unopened_img": "images/pot.png",
         "chest_opened_img": "images/pot_grey.png",
         "item_count": 4
+      },
+      {
+        "name": "Twinmold",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Stone Tower Temple Inverted Boss HC"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK10_TWINMOLD"
+        ],
+        "item_count": 1
+      },      
+      {
+        "name": "Boss Room Pots",
+        "access_rules": [
+          "$mm|Ancient Castle of Ikana Boss Pot 5"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK10_IGOS"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Defeat Igos Du Ikana",
+        "chest_unopened_img": "images/system/unknownsong.png",
+        "chest_opened_img": "images/system/unknownsong_check.png",
+        "access_rules": [
+          "$mm|Ancient Castle of Ikana Song Emptiness",
+          "{MM_gossip_stone}"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK10_IGOS"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Shuffled Boss",
+        "hosted_item": "OOT_BOSSPICK10_GOHMA",               
+        "visibility_rules": [
+          "setting_entrance_Boss"
+        ]                
       }
     ],
     "map_locations": [
@@ -4153,6 +4897,236 @@
         "chest_unopened_img": "images/system/blue.png",
         "chest_opened_img": "images/system/blue_check.png",
         "item_count": 8
+      },      
+      {
+        "name": "Gohma's Lair Grass",
+        "short_name": "Gohma",
+        "access_rules": [
+          "$oot|Deku Tree Boss Grass 1"
+        ],
+        "visibility_rules": [
+          "setting_shuffleGrassOot_dungeon,OOT_BOSSPICK11_GOHMA"
+        ],
+        "chest_unopened_img": "images/MM_Grass.png",
+        "chest_opened_img": "images/GrassGreyscale.png",
+        "item_count": 8
+      },
+      {
+        "name": "Queen Gohma",
+        "access_rules": [
+          "$oot|Deku Tree Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK11_GOHMA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Boss Room Chest",
+        "short_name": "Boss Room",
+        "access_rules": [
+          "$oot|Dodongo Cavern Boss Chest"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK11_DODONGO"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "King Dodongo",
+        "access_rules": [
+          "$oot|Dodongo Cavern Boss Container"
+          ],
+        "visibility_rules": [
+          "OOT_BOSSPICK11_DODONGO"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Pots Boss Room",
+        "short_name": "Boss Room",
+        "access_rules": [
+          "$oot|Jabu-Jabu Boss Pot 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsOot_dungeon,OOT_BOSSPICK11_BARINADE"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 6
+      },
+      {
+        "name": "Barinade",
+        "access_rules": [
+          "$oot|Jabu-Jabu Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK11_BARINADE"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Phantom Ganon",
+        "access_rules": [
+          "$oot|Forest Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK11_PHANTOM"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Volvagia",
+        "access_rules": [
+          "$oot|Fire Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK11_VOLVAGIA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Morpha",
+        "access_rules": [
+          "$oot|Water Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK11_MORPHA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Bongo Bongo",
+        "access_rules": [
+          "$oot|Shadow Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK11_BONGO"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Twinrova",
+        "access_rules": [
+          "$oot|Spirit Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK11_TWINROVA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Boss Room Grass",
+        "short_name": "Boss Room",
+        "chest_unopened_img": "images/MM_Grass.png",
+        "chest_opened_img": "images/GrassGreyscale.png",
+        "access_rules": [
+          "$mm|Woodfall Temple Boss Grass 01"
+        ],
+        "visibility_rules": [
+          "setting_shuffleGrassMm_dungeon,MM_BOSSPICK11_ODOLWA"
+        ],
+        "item_count": 16
+      },
+      {
+        "name": "Odolwa",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Woodfall Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK11_ODOLWA"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Boss Room Early Pots",
+        "access_rules": [
+          "$mm|Snowhead Temple Boss Pot Early 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK11_GOHT"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Boss Room Later Pots",
+        "access_rules": [
+          "$mm|Snowhead Temple Boss Pot 01"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK11_GOHT"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 10
+      },
+      {
+        "name": "Goht",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Snowhead Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK11_GOHT"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Gyorg",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Great Bay Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK11_GYORG"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Gyorg Surface Pots",
+        "access_rules": [
+          "$mm|Great Bay Temple Boss Pot 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK11_GYORG"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Gyorg Underwater Pots",
+        "access_rules": [
+          "$mm|Great Bay Temple Boss Pot Underwater 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK11_GYORG"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
       },
       {
         "name": "Twinmold",
@@ -4161,7 +5135,42 @@
         "access_rules": [
           "$mm|Stone Tower Temple Inverted Boss HC"
         ],
+        "visibility_rules": [
+          "MM_BOSSPICK11_TWINMOLD"
+        ],
         "item_count": 1
+      },      
+      {
+        "name": "Boss Room Pots",
+        "access_rules": [
+          "$mm|Ancient Castle of Ikana Boss Pot 5"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK11_IGOS"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Defeat Igos Du Ikana",
+        "chest_unopened_img": "images/system/unknownsong.png",
+        "chest_opened_img": "images/system/unknownsong_check.png",
+        "access_rules": [
+          "$mm|Ancient Castle of Ikana Song Emptiness",
+          "{MM_gossip_stone}"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK11_IGOS"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Shuffled Boss",
+        "hosted_item": "OOT_BOSSPICK11_GOHMA",               
+        "visibility_rules": [
+          "setting_entrance_Boss"
+        ]                
       }
     ],
     "map_locations": [
@@ -4824,6 +5833,164 @@
         "chest_unopened_img": "images/system/Icicle.png",
         "chest_opened_img": "images/system/Icicle_check.png",
         "item_count": 4
+      },      
+      {
+        "name": "Gohma's Lair Grass",
+        "short_name": "Gohma",
+        "access_rules": [
+          "$oot|Deku Tree Boss Grass 1"
+        ],
+        "visibility_rules": [
+          "setting_shuffleGrassOot_dungeon,OOT_BOSSPICK9_GOHMA"
+        ],
+        "chest_unopened_img": "images/MM_Grass.png",
+        "chest_opened_img": "images/GrassGreyscale.png",
+        "item_count": 8
+      },
+      {
+        "name": "Queen Gohma",
+        "access_rules": [
+          "$oot|Deku Tree Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK9_GOHMA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Boss Room Chest",
+        "short_name": "Boss Room",
+        "access_rules": [
+          "$oot|Dodongo Cavern Boss Chest"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK9_DODONGO"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "King Dodongo",
+        "access_rules": [
+          "$oot|Dodongo Cavern Boss Container"
+          ],
+        "visibility_rules": [
+          "OOT_BOSSPICK9_DODONGO"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Pots Boss Room",
+        "short_name": "Boss Room",
+        "access_rules": [
+          "$oot|Jabu-Jabu Boss Pot 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsOot_dungeon,OOT_BOSSPICK9_BARINADE"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 6
+      },
+      {
+        "name": "Barinade",
+        "access_rules": [
+          "$oot|Jabu-Jabu Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK9_BARINADE"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Phantom Ganon",
+        "access_rules": [
+          "$oot|Forest Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK9_PHANTOM"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Volvagia",
+        "access_rules": [
+          "$oot|Fire Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK9_VOLVAGIA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Morpha",
+        "access_rules": [
+          "$oot|Water Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK9_MORPHA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Bongo Bongo",
+        "access_rules": [
+          "$oot|Shadow Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK9_BONGO"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Twinrova",
+        "access_rules": [
+          "$oot|Spirit Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "OOT_BOSSPICK9_TWINROVA"
+        ],
+        "chest_unopened_img": "images/HC.png",
+        "chest_opened_img": "images/HC_grey.png",
+        "item_count": 1
+      },
+      {
+        "name": "Boss Room Grass",
+        "short_name": "Boss Room",
+        "chest_unopened_img": "images/MM_Grass.png",
+        "chest_opened_img": "images/GrassGreyscale.png",
+        "access_rules": [
+          "$mm|Woodfall Temple Boss Grass 01"
+        ],
+        "visibility_rules": [
+          "setting_shuffleGrassMm_dungeon,MM_BOSSPICK9_ODOLWA"
+        ],
+        "item_count": 16
+      },
+      {
+        "name": "Odolwa",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Woodfall Temple Boss Container"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK9_ODOLWA"
+        ],
+        "item_count": 1
       },
       {
         "name": "Boss Room Early Pots",
@@ -4831,7 +5998,7 @@
           "$mm|Snowhead Temple Boss Pot Early 1"
         ],
         "visibility_rules": [
-          "setting_shufflePotsMm_dungeon"
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK9_GOHT"
         ],
         "chest_unopened_img": "images/pot.png",
         "chest_opened_img": "images/pot_grey.png",
@@ -4843,7 +6010,7 @@
           "$mm|Snowhead Temple Boss Pot 01"
         ],
         "visibility_rules": [
-          "setting_shufflePotsMm_dungeon"
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK9_GOHT"
         ],
         "chest_unopened_img": "images/pot.png",
         "chest_opened_img": "images/pot_grey.png",
@@ -4856,7 +6023,90 @@
         "access_rules": [
           "$mm|Snowhead Temple Boss HC"
         ],
+        "visibility_rules": [
+          "MM_BOSSPICK9_GOHT"
+        ],
         "item_count": 1
+      },
+      {
+        "name": "Gyorg",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Great Bay Temple Boss HC"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK9_GYORG"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Gyorg Surface Pots",
+        "access_rules": [
+          "$mm|Great Bay Temple Boss Pot 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK9_GYORG"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Gyorg Underwater Pots",
+        "access_rules": [
+          "$mm|Great Bay Temple Boss Pot Underwater 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK9_GYORG"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Twinmold",
+        "chest_unopened_img": "images/system/heartcontainer.png",
+        "chest_opened_img": "images/system/heartcontainer_grey.png",
+        "access_rules": [
+          "$mm|Stone Tower Temple Inverted Boss HC"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK9_TWINMOLD"
+        ],
+        "item_count": 1
+      },      
+      {
+        "name": "Boss Room Pots",
+        "access_rules": [
+          "$mm|Ancient Castle of Ikana Boss Pot 5"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsMm_dungeon,MM_BOSSPICK9_IGOS"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Defeat Igos Du Ikana",
+        "chest_unopened_img": "images/system/unknownsong.png",
+        "chest_opened_img": "images/system/unknownsong_check.png",
+        "access_rules": [
+          "$mm|Ancient Castle of Ikana Song Emptiness",
+          "{MM_gossip_stone}"
+        ],
+        "visibility_rules": [
+          "MM_BOSSPICK9_IGOS"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Shuffled Boss",
+        "hosted_item": "OOT_BOSSPICK9_GOHMA",               
+        "visibility_rules": [
+          "setting_entrance_Boss"
+        ]                
       }
     ],
     "map_locations": [
