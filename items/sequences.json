@@ -3310,6 +3310,968 @@
     ]
   },
   {
+    "name": "Bosspicker Ghoma",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 0,
+    "loop": true,
+    "stages": [ 
+      {
+        "img": "images/entrance_boss_gohma.png",
+        "codes": "OOT_BOSSPICK0_GOHMA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_kingd.png",
+        "codes": "OOT_BOSSPICK0_DODONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_barinade.png",
+        "codes": "OOT_BOSSPICK0_BARINADE",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_phantom.png",
+        "codes": "OOT_BOSSPICK0_PHANTOM",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_volvagia.png",
+        "codes": "OOT_BOSSPICK0_VOLVAGIA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_morpha.png",
+        "codes": "OOT_BOSSPICK0_MORPHA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_bongo.png",
+        "codes": "OOT_BOSSPICK0_BONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinrova.png",
+        "codes": "OOT_BOSSPICK0_TWINROVA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_odolwa.png",
+        "codes": "MM_BOSSPICK0_ODOLWA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_goht.png",
+        "codes": "MM_BOSSPICK0_GOHT",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_gyorg.png",
+        "codes": "MM_BOSSPICK0_GYORG",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinmold.png",
+        "codes": "MM_BOSSPICK0_TWINMOLD",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_igos.png",
+        "codes": "MM_BOSSPICK0_IGOS",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Bosspicker Dodongo",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 1,
+    "loop": true,
+    "stages": [ 
+      {
+        "img": "images/entrance_boss_gohma.png",
+        "codes": "OOT_BOSSPICK1_GOHMA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_kingd.png",
+        "codes": "OOT_BOSSPICK1_DODONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_barinade.png",
+        "codes": "OOT_BOSSPICK1_BARINADE",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_phantom.png",
+        "codes": "OOT_BOSSPICK1_PHANTOM",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_volvagia.png",
+        "codes": "OOT_BOSSPICK1_VOLVAGIA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_morpha.png",
+        "codes": "OOT_BOSSPICK1_MORPHA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_bongo.png",
+        "codes": "OOT_BOSSPICK1_BONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinrova.png",
+        "codes": "OOT_BOSSPICK1_TWINROVA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_odolwa.png",
+        "codes": "MM_BOSSPICK1_ODOLWA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_goht.png",
+        "codes": "MM_BOSSPICK1_GOHT",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_gyorg.png",
+        "codes": "MM_BOSSPICK1_GYORG",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinmold.png",
+        "codes": "MM_BOSSPICK1_TWINMOLD",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_igos.png",
+        "codes": "MM_BOSSPICK1_IGOS",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Bosspicker Barinade",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 2,
+    "loop": true,
+    "stages": [ 
+      {
+        "img": "images/entrance_boss_gohma.png",
+        "codes": "OOT_BOSSPICK2_GOHMA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_kingd.png",
+        "codes": "OOT_BOSSPICK2_DODONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_barinade.png",
+        "codes": "OOT_BOSSPICK2_BARINADE",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_phantom.png",
+        "codes": "OOT_BOSSPICK2_PHANTOM",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_volvagia.png",
+        "codes": "OOT_BOSSPICK2_VOLVAGIA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_morpha.png",
+        "codes": "OOT_BOSSPICK2_MORPHA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_bongo.png",
+        "codes": "OOT_BOSSPICK2_BONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinrova.png",
+        "codes": "OOT_BOSSPICK2_TWINROVA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_odolwa.png",
+        "codes": "MM_BOSSPICK2_ODOLWA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_goht.png",
+        "codes": "MM_BOSSPICK2_GOHT",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_gyorg.png",
+        "codes": "MM_BOSSPICK2_GYORG",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinmold.png",
+        "codes": "MM_BOSSPICK2_TWINMOLD",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_igos.png",
+        "codes": "MM_BOSSPICK2_IGOS",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Bosspicker Phantom Ganon",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 0,
+    "loop": true,
+    "stages": [ 
+      {
+        "img": "images/entrance_boss_gohma.png",
+        "codes": "OOT_BOSSPICK3_GOHMA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_kingd.png",
+        "codes": "OOT_BOSSPICK3_DODONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_barinade.png",
+        "codes": "OOT_BOSSPICK3_BARINADE",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_phantom.png",
+        "codes": "OOT_BOSSPICK3_PHANTOM",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_volvagia.png",
+        "codes": "OOT_BOSSPICK3_VOLVAGIA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_morpha.png",
+        "codes": "OOT_BOSSPICK3_MORPHA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_bongo.png",
+        "codes": "OOT_BOSSPICK3_BONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinrova.png",
+        "codes": "OOT_BOSSPICK3_TWINROVA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_odolwa.png",
+        "codes": "MM_BOSSPICK3_ODOLWA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_goht.png",
+        "codes": "MM_BOSSPICK3_GOHT",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_gyorg.png",
+        "codes": "MM_BOSSPICK3_GYORG",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinmold.png",
+        "codes": "MM_BOSSPICK3_TWINMOLD",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_igos.png",
+        "codes": "MM_BOSSPICK3_IGOS",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Bosspicker Volvagoa",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 4,
+    "loop": true,
+    "stages": [ 
+      {
+        "img": "images/entrance_boss_gohma.png",
+        "codes": "OOT_BOSSPICK4_GOHMA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_kingd.png",
+        "codes": "OOT_BOSSPICK4_DODONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_barinade.png",
+        "codes": "OOT_BOSSPICK4_BARINADE",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_phantom.png",
+        "codes": "OOT_BOSSPICK4_PHANTOM",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_volvagia.png",
+        "codes": "OOT_BOSSPICK4_VOLVAGIA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_morpha.png",
+        "codes": "OOT_BOSSPICK4_MORPHA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_bongo.png",
+        "codes": "OOT_BOSSPICK4_BONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinrova.png",
+        "codes": "OOT_BOSSPICK4_TWINROVA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_odolwa.png",
+        "codes": "MM_BOSSPICK4_ODOLWA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_goht.png",
+        "codes": "MM_BOSSPICK4_GOHT",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_gyorg.png",
+        "codes": "MM_BOSSPICK4_GYORG",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinmold.png",
+        "codes": "MM_BOSSPICK4_TWINMOLD",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_igos.png",
+        "codes": "MM_BOSSPICK4_IGOS",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Bosspicker Morpha",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 5,
+    "loop": true,
+    "stages": [ 
+      {
+        "img": "images/entrance_boss_gohma.png",
+        "codes": "OOT_BOSSPICK5_GOHMA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_kingd.png",
+        "codes": "OOT_BOSSPICK5_DODONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_barinade.png",
+        "codes": "OOT_BOSSPICK5_BARINADE",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_phantom.png",
+        "codes": "OOT_BOSSPICK5_PHANTOM",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_volvagia.png",
+        "codes": "OOT_BOSSPICK5_VOLVAGIA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_morpha.png",
+        "codes": "OOT_BOSSPICK5_MORPHA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_bongo.png",
+        "codes": "OOT_BOSSPICK5_BONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinrova.png",
+        "codes": "OOT_BOSSPICK5_TWINROVA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_odolwa.png",
+        "codes": "MM_BOSSPICK5_ODOLWA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_goht.png",
+        "codes": "MM_BOSSPICK5_GOHT",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_gyorg.png",
+        "codes": "MM_BOSSPICK5_GYORG",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinmold.png",
+        "codes": "MM_BOSSPICK5_TWINMOLD",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_igos.png",
+        "codes": "MM_BOSSPICK5_IGOS",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Bosspicker Bongo Bongo",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 6,
+    "loop": true,
+    "stages": [ 
+      {
+        "img": "images/entrance_boss_gohma.png",
+        "codes": "OOT_BOSSPICK6_GOHMA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_kingd.png",
+        "codes": "OOT_BOSSPICK6_DODONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_barinade.png",
+        "codes": "OOT_BOSSPICK6_BARINADE",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_phantom.png",
+        "codes": "OOT_BOSSPICK6_PHANTOM",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_volvagia.png",
+        "codes": "OOT_BOSSPICK6_VOLVAGIA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_morpha.png",
+        "codes": "OOT_BOSSPICK6_MORPHA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_bongo.png",
+        "codes": "OOT_BOSSPICK6_BONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinrova.png",
+        "codes": "OOT_BOSSPICK6_TWINROVA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_odolwa.png",
+        "codes": "MM_BOSSPICK6_ODOLWA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_goht.png",
+        "codes": "MM_BOSSPICK6_GOHT",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_gyorg.png",
+        "codes": "MM_BOSSPICK6_GYORG",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinmold.png",
+        "codes": "MM_BOSSPICK6_TWINMOLD",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_igos.png",
+        "codes": "MM_BOSSPICK6_IGOS",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Bosspicker Twinrova",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 7,
+    "loop": true,
+    "stages": [ 
+      {
+        "img": "images/entrance_boss_gohma.png",
+        "codes": "OOT_BOSSPICK7_GOHMA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_kingd.png",
+        "codes": "OOT_BOSSPICK7_DODONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_barinade.png",
+        "codes": "OOT_BOSSPICK7_BARINADE",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_phantom.png",
+        "codes": "OOT_BOSSPICK7_PHANTOM",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_volvagia.png",
+        "codes": "OOT_BOSSPICK7_VOLVAGIA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_morpha.png",
+        "codes": "OOT_BOSSPICK7_MORPHA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_bongo.png",
+        "codes": "OOT_BOSSPICK7_BONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinrova.png",
+        "codes": "OOT_BOSSPICK7_TWINROVA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_odolwa.png",
+        "codes": "MM_BOSSPICK7_ODOLWA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_goht.png",
+        "codes": "MM_BOSSPICK7_GOHT",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_gyorg.png",
+        "codes": "MM_BOSSPICK7_GYORG",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinmold.png",
+        "codes": "MM_BOSSPICK7_TWINMOLD",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_igos.png",
+        "codes": "MM_BOSSPICK7_IGOS",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Bosspicker Odolwa",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 8,
+    "loop": true,
+    "stages": [ 
+      {
+        "img": "images/entrance_boss_gohma.png",
+        "codes": "OOT_BOSSPICK8_GOHMA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_kingd.png",
+        "codes": "OOT_BOSSPICK8_DODONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_barinade.png",
+        "codes": "OOT_BOSSPICK8_BARINADE",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_phantom.png",
+        "codes": "OOT_BOSSPICK8_PHANTOM",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_volvagia.png",
+        "codes": "OOT_BOSSPICK8_VOLVAGIA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_morpha.png",
+        "codes": "OOT_BOSSPICK8_MORPHA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_bongo.png",
+        "codes": "OOT_BOSSPICK8_BONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinrova.png",
+        "codes": "OOT_BOSSPICK8_TWINROVA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_odolwa.png",
+        "codes": "MM_BOSSPICK8_ODOLWA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_goht.png",
+        "codes": "MM_BOSSPICK8_GOHT",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_gyorg.png",
+        "codes": "MM_BOSSPICK8_GYORG",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinmold.png",
+        "codes": "MM_BOSSPICK8_TWINMOLD",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_igos.png",
+        "codes": "MM_BOSSPICK8_IGOS",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Bosspicker Goht",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 9,
+    "loop": true,
+    "stages": [ 
+      {
+        "img": "images/entrance_boss_gohma.png",
+        "codes": "OOT_BOSSPICK9_GOHMA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_kingd.png",
+        "codes": "OOT_BOSSPICK9_DODONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_barinade.png",
+        "codes": "OOT_BOSSPICK9_BARINADE",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_phantom.png",
+        "codes": "OOT_BOSSPICK9_PHANTOM",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_volvagia.png",
+        "codes": "OOT_BOSSPICK9_VOLVAGIA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_morpha.png",
+        "codes": "OOT_BOSSPICK9_MORPHA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_bongo.png",
+        "codes": "OOT_BOSSPICK9_BONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinrova.png",
+        "codes": "OOT_BOSSPICK9_TWINROVA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_odolwa.png",
+        "codes": "MM_BOSSPICK9_ODOLWA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_goht.png",
+        "codes": "MM_BOSSPICK9_GOHT",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_gyorg.png",
+        "codes": "MM_BOSSPICK9_GYORG",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinmold.png",
+        "codes": "MM_BOSSPICK9_TWINMOLD",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_igos.png",
+        "codes": "MM_BOSSPICK9_IGOS",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Bosspicker Gyorg",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 10,
+    "loop": true,
+    "stages": [ 
+      {
+        "img": "images/entrance_boss_gohma.png",
+        "codes": "OOT_BOSSPICK10_GOHMA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_kingd.png",
+        "codes": "OOT_BOSSPICK10_DODONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_barinade.png",
+        "codes": "OOT_BOSSPICK10_BARINADE",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_phantom.png",
+        "codes": "OOT_BOSSPICK10_PHANTOM",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_volvagia.png",
+        "codes": "OOT_BOSSPICK10_VOLVAGIA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_morpha.png",
+        "codes": "OOT_BOSSPICK10_MORPHA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_bongo.png",
+        "codes": "OOT_BOSSPICK10_BONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinrova.png",
+        "codes": "OOT_BOSSPICK10_TWINROVA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_odolwa.png",
+        "codes": "MM_BOSSPICK10_ODOLWA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_goht.png",
+        "codes": "MM_BOSSPICK10_GOHT",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_gyorg.png",
+        "codes": "MM_BOSSPICK10_GYORG",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinmold.png",
+        "codes": "MM_BOSSPICK10_TWINMOLD",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_igos.png",
+        "codes": "MM_BOSSPICK10_IGOS",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Bosspicker Twinmold",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 11,
+    "loop": true,
+    "stages": [ 
+      {
+        "img": "images/entrance_boss_gohma.png",
+        "codes": "OOT_BOSSPICK11_GOHMA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_kingd.png",
+        "codes": "OOT_BOSSPICK11_DODONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_barinade.png",
+        "codes": "OOT_BOSSPICK11_BARINADE",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_phantom.png",
+        "codes": "OOT_BOSSPICK11_PHANTOM",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_volvagia.png",
+        "codes": "OOT_BOSSPICK11_VOLVAGIA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_morpha.png",
+        "codes": "OOT_BOSSPICK11_MORPHA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_bongo.png",
+        "codes": "OOT_BOSSPICK11_BONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinrova.png",
+        "codes": "OOT_BOSSPICK11_TWINROVA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_odolwa.png",
+        "codes": "MM_BOSSPICK11_ODOLWA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_goht.png",
+        "codes": "MM_BOSSPICK11_GOHT",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_gyorg.png",
+        "codes": "MM_BOSSPICK11_GYORG",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinmold.png",
+        "codes": "MM_BOSSPICK11_TWINMOLD",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_igos.png",
+        "codes": "MM_BOSSPICK11_IGOS",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
+    "name": "Bosspicker Igos du Ikana",
+    "type": "progressive",
+    "allow_disabled": false,
+    "initial_stage_idx": 12,
+    "loop": true,
+    "stages": [ 
+      {
+        "img": "images/entrance_boss_gohma.png",
+        "codes": "OOT_BOSSPICK12_GOHMA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_kingd.png",
+        "codes": "OOT_BOSSPICK12_DODONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_barinade.png",
+        "codes": "OOT_BOSSPICK12_BARINADE",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_phantom.png",
+        "codes": "OOT_BOSSPICK12_PHANTOM",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_volvagia.png",
+        "codes": "OOT_BOSSPICK12_VOLVAGIA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_morpha.png",
+        "codes": "OOT_BOSSPICK12_MORPHA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_bongo.png",
+        "codes": "OOT_BOSSPICK12_BONGO",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinrova.png",
+        "codes": "OOT_BOSSPICK12_TWINROVA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_odolwa.png",
+        "codes": "MM_BOSSPICK12_ODOLWA",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_goht.png",
+        "codes": "MM_BOSSPICK12_GOHT",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_gyorg.png",
+        "codes": "MM_BOSSPICK12_GYORG",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_twinmold.png",
+        "codes": "MM_BOSSPICK12_TWINMOLD",
+        "inherit_codes": false
+      },
+      {
+        "img": "images/entrance_boss_igos.png",
+        "codes": "MM_BOSSPICK12_IGOS",
+        "inherit_codes": false
+      }
+    ]
+  },
+  {
     "name": "Bomber's Code",
     "type": "progressive",
     "allow_disabled": false,
