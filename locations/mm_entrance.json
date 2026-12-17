@@ -16884,7 +16884,7 @@
               {
                 "name": "Ikana Castle -> Ikana Castle Exterior",
                 "access_rules": [
-                  "$mm|Ikana Canyon Grass 1"
+                  "$mm|Ikana Castle Enter"
                 ],
                 "short_name": "Castle -> Castle Exterior",
                 "sections": [             
@@ -16945,7 +16945,7 @@
               {
                 "name": "Ikana Castle Exterior -> Ikana Castle",
                 "access_rules": [
-                  "$mm|Ikana Castle Enter"
+                  "$mm|Ancient Castle of Ikana Pot Exterior"
                 ],
                 "short_name": "Castle Exterior -> Castle",
                 "sections": [             
@@ -17061,7 +17061,7 @@
                      "setting_entrance_ic"
                     ],
                             "x": 905,
-                            "y": 435
+                            "y": 440
                           }
                         ]
                       },
@@ -17420,7 +17420,7 @@
                 "access_rules": [
                   "$mm|Stone Tower Temple Boss Entry"
                 ],
-                "short_name": "Inv. STT -> Boss",
+                "short_name": "ST -> Inv. STT",
                 "sections": [              
                  {
                     "name": "Dungeons",                

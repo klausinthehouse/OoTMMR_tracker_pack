@@ -1696,8 +1696,8 @@
             "map_locations": [
               {
                 "map": "termina",
-                "x": 575,
-                "y": 288
+                "x": 588,
+                "y": 220
               }
             ]
           },
@@ -3230,7 +3230,7 @@
                 ],
                 "chest_unopened_img": "images/system/tree.png",
                 "chest_opened_img": "images/system/tree_grey.png",                
-                "item_count": 6
+                "item_count": 7
               },
               {
                 "name": "Ranch Bushes",                    
@@ -7526,14 +7526,14 @@
                 "short_name": "Cape Ledge",
                 "sections": [
                   {
-                    "name": "Zora Cape Ledge Chest 1",
+                    "name": "Ledge Chest 1",
                     "access_rules": [
                       "$mm|Zora Cape Ledge Chest 1"
                     ],
                     "item_count": 1
                   },
                   {
-                    "name": "Zora Cape Ledge Chest 2",
+                    "name": "Ledge Chest 2",
                     "access_rules": [
                       "$mm|Zora Cape Ledge Chest 2"
                     ],
@@ -7711,7 +7711,7 @@
               {
                 "name": "Large Boulders in Upper Area",                    
                 "access_rules": [
-                  "$mm|Road to Ikana Large Boulder"
+                  "$mm|Road to Ikana Large Boulders"
                 ],
                 "visibility_rules": [
                   "setting_BoulderMm_overworld"
@@ -8546,6 +8546,53 @@
                         "map": "termina",
                         "x": 950,
                         "y": 273
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ancient Castle of Ikana Exterior",
+                    "short_name": "Ikana Castle Exterior",
+                    "sections": [
+                      {
+                        "name": "Outside Entrance Grass",
+                        "short_name": "Outside",
+                        "chest_unopened_img": "images/MM_Grass.png",
+                        "chest_opened_img": "images/GrassGreyscale.png",
+                        "access_rules": [
+                          "$mm|Ancient Castle of Ikana Grass 01"
+                        ],
+                        "visibility_rules": [
+                          "setting_shuffleGrassMm_dungeon"
+                        ],
+                        "item_count": 12
+                      },
+                      {
+                        "name": "Outside Entrance Pot",
+                        "access_rules": [
+                          "$mm|Ancient Castle of Ikana Pot Exterior"
+                        ],
+                        "visibility_rules": [
+                          "setting_shufflePotsMm_dungeon"
+                        ],
+                        "chest_unopened_img": "images/pot.png",
+                        "chest_opened_img": "images/pot_grey.png",
+                        "item_count": 1
+                      },
+                      {
+                        "name": "Castle PoH",
+                        "chest_unopened_img": "images/system/heartpiece.png",
+                        "chest_opened_img": "images/system/heartpiece_grey.png",
+                        "access_rules": [
+                          "$mm|Ancient Castle of Ikana HP"
+                        ],
+                        "item_count": 1
+                      }   
+                    ],
+                    "map_locations": [
+                      {
+                        "map": "termina",
+                        "x": 936,
+                        "y": 340
                       }
                     ]
                   },
