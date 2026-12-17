@@ -700,7 +700,7 @@
     "name": "Wallet",
     "type": "progressive",
     "allow_disabled": false,
-    "initial_stage_idx": 1,
+    "initial_stage_idx": 0,
     "stages": [
       {
         "img": "images/items/mm_wallet.png",
@@ -1538,6 +1538,18 @@
         "codes": "MM_HAMMER, MM_SHARED_HAMMER"
       }
     ]
+  },
+  {
+    "name": "Master Sword MM",
+    "type": "toggle",
+    "img": "images/sword2.png",
+    "codes": "MM_SWORD_MASTER"
+  },
+  {
+    "name": "Biggoron Sword MM",
+    "type": "toggle",
+    "img": "images/sword3.png",
+    "codes": "MM_SWORD_GORON"
   },
   {
     "name": "A Button",

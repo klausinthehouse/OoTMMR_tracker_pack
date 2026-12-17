@@ -1,5 +1,3 @@
-# This tracker pack is getting reworked by KlausInTheHouse! If you want to use Jupiter0Fire's Tracker please use her new webtracker at [The Last Tracker](https://www.thelasttracker.org/)!
-
 # EmoTracker Pack (map + items) for OoTMM
 
 Original created by Jupiterfire and wbsh

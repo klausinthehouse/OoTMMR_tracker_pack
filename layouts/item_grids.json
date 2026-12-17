@@ -1045,7 +1045,15 @@
             "MM_MASK_FIERCE_DEITY",
             "MM_MASK_ADULT",
             "MM_BOMBERS"       
-          ],
+          ]
+        ]
+      },
+      {
+        "type": "itemgrid",
+        "h_alignment": "left",
+        "item_margin": "1,1",
+        "scale": 0.8,
+        "rows": [          
           [  
             "MM_MASK_SKULL",
             "MM_MASK_SPOOKY",
@@ -1054,17 +1062,21 @@
             "MM_BOOTS_HOVER",
             "MM_TUNIC_GORON",
             "MM_TUNIC_ZORA",
-            "MM_SCALE"
+            "MM_SCALE",            
+            "MM_STONE_OF_AGONY"
+            
           ],
           [
             "MM_SPELL_FIRE",
             "MM_SPELL_WIND",
-            "MM_SPELL_LOVE",
-            "MM_HAMMER",
+            "MM_SPELL_LOVE",     
             "MM_STRENGTH",
             "MM_BOOMERANG",
             "MM_SLINGSHOT",
-            "MM_STONE_OF_AGONY"
+            "MM_HAMMER",
+            "MM_SWORD_MASTER",
+            "MM_SWORD_GORON"
+            
           ]
         ]
       },
