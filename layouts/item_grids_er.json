@@ -7,6 +7,9 @@
             "item_margin": "1,2",
             "rows": [
                 [
+                    "Label-OOT"
+                ],
+                [
                     "OOT_entrance_dungeon_deku",
                     "OOT_entrance_dungeon_dodongo",
                     "OOT_entrance_dungeon_jabu"
@@ -26,6 +29,9 @@
                     "OOT_entrance_dungeon_botw",
                     "OOT_entrance_dungeon_ice",
                     "OOT_entrance_dungeon_gtg"
+                ],
+                [
+                    "Label-MM"
                 ],
                 [
                     "MM_entrance_dungeon_woodfall",
@@ -54,6 +60,9 @@
             "h_alignment": "center",
             "item_margin": "1,2",
             "rows": [
+                [
+                    "Label-OOT"
+                ],
                 [
                     "OOT_entrance_grotto_dm_storm",
                     "OOT_entrance_grotto_dmc_gen",
@@ -100,6 +109,9 @@
                     "OOT_entrance_grotto_wolfo",
                     "OOT_entrance_grotto_hf_dive",
                     "OOT_entrance_grotto_gv_octo"                     
+                ],
+                [
+                    "Label-MM"
                 ],
                 [              
                     "MM_entrance_grotto_gb_fisher",
@@ -153,6 +165,9 @@
             "item_margin": "1,2",
             "rows": [
                 [
+                    "Label-OOT"
+                ],
+                [
                     "OOT_entrance_boss_gohma",
                     "OOT_entrance_boss_kingd",
                     "OOT_entrance_boss_barinade"
@@ -163,6 +178,9 @@
                     "OOT_entrance_boss_morpha",                
                     "OOT_entrance_boss_bongo",
                     "OOT_entrance_boss_twinrova"        
+                ],
+                [
+                    "Label-MM"
                 ],
                 [
                     "MM_entrance_boss_odolwa",
@@ -182,22 +200,37 @@
             "item_margin": "1,2",
             "rows": [
                 [
+                    "Label-OOT"
+                ],
+                [                
+                    "Label-KF",              
                     "OOT_entrance_interior_kf_home",
                     "OOT_entrance_interior_kf_kia",
                     "OOT_entrance_interior_kf_mido",
                     "OOT_entrance_interior_kf_saria",
-                    "OOT_entrance_interior_kf_twin"                    
+                    "OOT_entrance_interior_kf_twin",
+                    "OOT_entrance_interior_kf_shop"                    
                 ],
                 [
+                    "Label-H", 
                     "OOT_entrance_interior_hm_guard",
                     "OOT_entrance_interior_hm_shoot",
                     "OOT_entrance_interior_hm_bowl",
                     "OOT_entrance_interior_hm_chest",
                     "OOT_entrance_interior_hm_alley",
                     "OOT_entrance_interior_hm_doglady",
-                    "OOT_entrance_interior_hm_tot"                    
+                    "OOT_entrance_interior_hm_bomb",                
                 ],
-                [               
+                [
+                    "OOT_entrance_interior_hm_bazaar",
+                    "OOT_entrance_interior_hm_potion",  
+                    "OOT_entrance_interior_hm_tot", 
+                    "OOT_entrance_interior_llr_house",
+                    "OOT_entrance_interior_llr_silo",
+                    "OOT_entrance_interior_llr_stable" 
+                ],
+                [         
+                    "Label-KAK",       
                     "OOT_entrance_interior_kak_house",
                     "OOT_entrance_interior_kak_impa",
                     "OOT_entrance_interior_kak_impa_back",
@@ -205,27 +238,21 @@
                     "OOT_entrance_interior_kak_skull",
                     "OOT_entrance_interior_kak_windmill",
                     "OOT_entrance_interior_kak_witch",
+                    "OOT_entrance_interior_kak_bazaar",
+                    "OOT_entrance_interior_kak_potion",                    
                     "OOT_entrance_interior_gy_hut"
                 ],
                 [
-                    "OOT_entrance_interior_llr_house",
-                    "OOT_entrance_interior_llr_silo",
-                    "OOT_entrance_interior_llr_stable",
-                    "OOT_entrance_interior_lh_fish",
-                    "OOT_entrance_interior_lh_lab",                    
-                    "OOT_entrance_interior_gv_tent"                       
-                ],
-                [
-                    "OOT_entrance_interior_hm_bomb",
-                    "OOT_entrance_interior_kf_shop",
-                    "OOT_entrance_interior_hm_bazaar",
-                    "OOT_entrance_interior_hm_potion",     
-                    "OOT_entrance_interior_kak_bazaar",
-                    "OOT_entrance_interior_kak_potion",
+                    "Label-DM",
                     "OOT_entrance_interior_gc_shop",
-                    "OOT_entrance_interior_zd_shop"                    
+                    "Label-LH", 
+                    "OOT_entrance_interior_lh_fish",
+                    "OOT_entrance_interior_lh_lab",
+                    "OOT_entrance_interior_zd_shop",
+                    "Label-G", 
+                    "OOT_entrance_interior_gv_tent"
                 ],
-                [                
+                [             
                     "OOT_entrance_interior_cg_fairy",
                     "OOT_entrance_interior_dm_fairy",
                     "OOT_entrance_interior_dmc_fairy",
@@ -233,43 +260,57 @@
                     "OOT_entrance_interior_dc_fairy",
                     "OOT_entrance_interior_ogc_fairy"
                 ],
+                [
+                    "Label-MM"
+                ],
                 [          
+                    "Label-T",
                     "MM_entrance_interior_ct_mayor",
                     "MM_entrance_interior_ct_milk",
                     "MM_entrance_interior_ct_chest",                                 
                     "MM_entrance_interior_ct_hd",
                     "MM_entrance_interior_ct_inn",
                     "MM_entrance_interior_ct_shoot",  
+                    "MM_entrance_interior_ct_bomb" 
+                ],
+                [          
+                    "MM_entrance_interior_ct_shop",
+                    "MM_entrance_interior_ct_curio",            
                     "MM_entrance_interior_ct_post",
                     "MM_entrance_interior_ct_sword",                    
                     "MM_entrance_interior_ct_lottery",
                     "MM_entrance_interior_ct_kafei",
-                    "MM_entrance_interior_kafei_tele"
+                    "MM_entrance_interior_kafei_tele",
+                    "MM_entrance_interior_tf_obs",
+                    "MM_entrance_interior_obs_tele"
                 ],
-                [
+                [     
+                    "Label-SS",
                     "MM_entrance_interior_ss_shoot",
                     "MM_entrance_interior_ss_touri",
+                    "MM_entrance_interior_ss_shop",
                     "MM_entrance_interior_dp_monkey",
                     "MM_entrance_interior_dp_throne",
                     "MM_entrance_interior_dp_race"
                 ],
-                [   
-                    "MM_entrance_interior_tf_obs",
-                    "MM_entrance_interior_obs_tele",
+                [        
+                    "Label-MR",                    
                     "MM_entrance_interior_rr_cucco",
                     "MM_entrance_interior_rr_dog",
                     "MM_entrance_interior_rr_house",
-                    "MM_entrance_interior_rr_stable"
-                    
+                    "MM_entrance_interior_rr_stable"                    
                 ],
-                [
+                [     
+                    "Label-M",
                     "MM_entrance_interior_mv_smith",
                     "MM_entrance_interior_mv_gy",
                     "MM_entrance_interior_ti_race",
                     "MM_entrance_interior_gv_island",
-                    "MM_entrance_interior_gv_shrine"
+                    "MM_entrance_interior_gv_shrine",
+                     "MM_entrance_interior_gs_shop"
                 ],
-                [
+                [     
+                    "Label-GB",
                     "MM_entrance_interior_gb_fisher",
                     "MM_entrance_interior_gb_lab",                    
                     "MM_entrance_interior_zc_beaver",                   
@@ -281,21 +322,15 @@
                     "MM_entrance_interior_zh_tijo",
                     "MM_entrance_interior_zh_japas",
                     "MM_entrance_interior_zh_evan", 
-                    "MM_entrance_interior_zh_lulu"    
+                    "MM_entrance_interior_zh_lulu",
+                    "MM_entrance_interior_zh_shop"     
                 ],
-                [   
+                [        
+                    "Label-I",
                     "MM_entrance_interior_ic_music",
                     "MM_entrance_interior_ic_poe",
                     "MM_entrance_interior_ic_spring"                   
-                ],                      
-                [       
-                    "MM_entrance_interior_ct_bomb",
-                    "MM_entrance_interior_ct_shop",
-                    "MM_entrance_interior_ct_curio", 
-                    "MM_entrance_interior_ss_shop",                 
-                    "MM_entrance_interior_gs_shop", 
-                    "MM_entrance_interior_zh_shop" 
-                ],
+                ], 
                 [   
                     "MM_entrance_interior_ct_fairy",
                     "MM_entrance_interior_wf_fairy",                      
@@ -314,13 +349,18 @@
             "item_margin": "1,2",
             "rows": [
                 [
+                    "Label-OOT"
+                ],
+                [     
+                    "Label-KF",
                     "OOT_entrance_overworld_kf",
                     "OOT_entrance_overworld_lw",
                     "OOT_entrance_overworld_lw_bridge",
                     "OOT_entrance_overworld_sfm",
                     "OOT_entrance_overworld_sfm_back"                   
                 ],
-                [
+                [     
+                    "Label-H",
                     "OOT_entrance_overworld_hf",
                     "OOT_entrance_overworld_llr",
                     "OOT_entrance_overworld_market",
@@ -329,12 +369,14 @@
                     "OOT_entrance_overworld_market_tot",
                     "OOT_entrance_overworld_cg"                      
                 ],
-                [
+                [     
+                    "Label-KAK",
                     "OOT_entrance_overworld_kak",
                     "OOT_entrance_overworld_kak_fence",
                     "OOT_entrance_overworld_kak_gy"
                 ],
-                [
+                [     
+                    "Label-DM",
                     "OOT_entrance_overworld_dm_path",
                     "OOT_entrance_overworld_dm_smt",
                     "OOT_entrance_overworld_gc",
@@ -343,7 +385,8 @@
                     "OOT_entrance_overworld_dmc_lwr",
                     "OOT_entrance_overworld_dmc_upr"
                 ],
-                [
+                [     
+                    "Label-LH",
                     "OOT_entrance_overworld_lh",
                     "OOT_entrance_overworld_lh_pond",
                     "OOT_entrance_overworld_zr",
@@ -352,7 +395,8 @@
                     "OOT_entrance_overworld_zd_back",
                     "OOT_entrance_overworld_zf"
                 ],
-                [
+                [     
+                    "Label-G",
                     "OOT_entrance_overworld_gv_front",
                     "OOT_entrance_overworld_gv_back",
                     "OOT_entrance_overworld_gf",
@@ -360,6 +404,10 @@
                     "OOT_entrance_overworld_dc"
                 ],
                 [
+                    "Label-MM"
+                ],
+                [     
+                    "Label-T",
                     "MM_entrance_overworld_ss",
                     "MM_entrance_overworld_ss_back",
                     "MM_entrance_overworld_ss_path",
@@ -378,13 +426,15 @@
                     "MM_entrance_overworld_tf_n",
                     "MM_entrance_overworld_tf_w"
                 ],
-                [
+                [     
+                    "Label-MR",
                     "MM_entrance_overworld_mr",
                     "MM_entrance_overworld_mr_back",
                     "MM_entrance_overworld_mr_gorman",
                     "MM_entrance_overworld_rr"
                 ],
-                [
+                [     
+                    "Label-M",
                     "MM_entrance_overworld_mv_path",
                     "MM_entrance_overworld_mv_path_back",
                     "MM_entrance_overworld_mv",
@@ -394,7 +444,8 @@
                     "MM_entrance_overworld_sh_path_back",
                     "MM_entrance_overworld_sh"
                 ],
-                [
+                [     
+                    "Label-GB",
                     "MM_entrance_overworld_gb",
                     "MM_entrance_overworld_gb_lab",
                     "MM_entrance_overworld_gb_ledge",
@@ -402,13 +453,15 @@
                     "MM_entrance_overworld_zh",
                     "MM_entrance_overworld_zh_back"
                 ],
-                [
+                [     
+                    "Label-I",
                     "MM_entrance_overworld_ic_path_back",
                     "MM_entrance_overworld_ic_path_front",
                     "MM_entrance_overworld_ic_path_upr",
                     "MM_entrance_overworld_igy",
                     "MM_entrance_overworld_ic_lwr",
                     "MM_entrance_overworld_ic_upr",
+                    "MM_entrance_overworld_castle",
                     "MM_entrance_overworld_st",
                     "MM_entrance_overworld_st_inv"
                 ]
@@ -423,12 +476,18 @@
             "item_margin": "1,2",
             "rows": [
                 [
+                    "Label-OOT"
+                ],
+                [
                     "OOT_entrance_song_minuet",
                     "OOT_entrance_song_bolero",
                     "OOT_entrance_song_serenade",
                     "OOT_entrance_song_requiem",
                     "OOT_entrance_song_nocturne",
                     "OOT_entrance_song_prelude"
+                ],
+                [
+                    "Label-MM"
                 ],
                 [
                     "MM_entrance_owl_town",                    

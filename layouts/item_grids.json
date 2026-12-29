@@ -69,19 +69,49 @@
             "OOT_MAGIC_UPGRADE",
             "OOT_STRENGTH",
             "OOT_WALLET1"
+          ]
+        ]
+      },
+      {
+        "type": "itemgrid",
+        "h_alignment": "left",
+        "item_margin": "1,1",
+        "scale": 0.7,
+        "rows": [
+          [
+            "OOT_CHICKEN",
+            "OOT_ZELDA_LETTER",
+            "OOT_MASK_KEATON",
+            "OOT_MASK_SKULL",
+            "OOT_MASK_SPOOKY",
+            "OOT_MASK_BUNNY",
+            "OOT_MASK_TRUTH",
+            "OOT_MASK_GORON",
+            "OOT_MASK_ZORA",
+            "OOT_MASK_GERUDO"
           ],
           [
-            "OOT_GS_TOKEN",
-            "OOT_STONE_OF_AGONY",
+            "OOT_POCKET_CUCCO",
+            "OOT_COJIRO",
+            "OOT_ODD_MUSHROOM",
+            "OOT_ODD_POTION",
+            "OOT_POACHER_SAW",
+            "OOT_BROKEN_GORON_SWORD",
+            "OOT_PRESCRIPTION",
+            "OOT_EYEBALL_FROG",
+            "OOT_EYE_DROPS",
+            "OOT_CLAIM_CHECK"
+          ]
+        ]
+      },
+      {
+        "type": "itemgrid",
+        "h_alignment": "left",
+        "item_margin": "1,1",
+        "scale": 0.875,
+        "rows": [
+          [
             "OOT_GERUDO_CARD",
-            "OOT_COIN_RED",
-            "OOT_COIN_GREEN",
-            "OOT_COIN_BLUE",
-            "OOT_COIN_YELLOW",
-            "OOT_gossip_stone"
-          ],
-          [
-            "OOT_DOUBLE_DEFENSE",
             "OOT_GREAT_FAIRY_SWORD",
             "OOT_SPIN_UPGRADE",     
             "OOT_MASK_BLAST",
@@ -109,46 +139,16 @@
             "OOT_BUTTON_C_LEFT",
             "OOT_BUTTON_C_RIGHT",
             "OOT_BUTTON_C_UP"
-          ]
-        ]
-      },
-      {
-        "type": "itemgrid",
-        "h_alignment": "left",
-        "item_margin": "1,1",
-        "scale": 0.7,
-        "rows": [
+          ],
           [
-            "OOT_CHICKEN",
-            "OOT_ZELDA_LETTER",
-            "OOT_MASK_KEATON",
-            "OOT_MASK_SKULL",
-            "OOT_MASK_SPOOKY",
-            "OOT_MASK_BUNNY",
-            "OOT_MASK_TRUTH",
-            "OOT_MASK_GORON",
-            "OOT_MASK_ZORA",
-            "OOT_MASK_GERUDO"
-          ]
-        ]
-      },
-      {
-        "type": "itemgrid",
-        "h_alignment": "left",
-        "item_margin": "1,1",
-        "scale": 0.7,
-        "rows": [
-          [
-            "OOT_POCKET_CUCCO",
-            "OOT_COJIRO",
-            "OOT_ODD_MUSHROOM",
-            "OOT_ODD_POTION",
-            "OOT_POACHER_SAW",
-            "OOT_BROKEN_GORON_SWORD",
-            "OOT_PRESCRIPTION",
-            "OOT_EYEBALL_FROG",
-            "OOT_EYE_DROPS",
-            "OOT_CLAIM_CHECK"
+            "OOT_DOUBLE_DEFENSE",
+            "OOT_GS_TOKEN",
+            "OOT_STONE_OF_AGONY",
+            "OOT_COIN_RED",
+            "OOT_COIN_GREEN",
+            "OOT_COIN_BLUE",
+            "OOT_COIN_YELLOW",
+            "OOT_gossip_stone"
           ]
         ]
       },
@@ -1013,7 +1013,7 @@
             "MM_MASK_STONE",
             "MM_MASK_GREAT_FAIRY",
             "MM_MASK_DEKU",
-            "MM_PENDANT_OF_MEMORIES",
+            "MM_LETTER_TO_KAFEI",
             "MM_DEED_SWAMP"
           ],
           [
@@ -1023,7 +1023,7 @@
             "MM_MASK_DON_GERO",
             "MM_MASK_SCENTS",
             "MM_MASK_GORON",
-            "MM_LETTER_TO_KAFEI",
+            "MM_PENDANT_OF_MEMORIES",
             "MM_DEED_MOUNTAIN"
           ],
           [

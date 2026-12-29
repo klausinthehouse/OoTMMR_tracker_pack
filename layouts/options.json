@@ -3054,6 +3054,11 @@
       },
       {
         "type": "item",
+        "item": "MM_SOUL_NPC_POE_COLLECTOR",
+        "height": 16
+      },
+      {
+        "type": "item",
         "item": "MM_SOUL_NPC_GURU_GURU",
         "height": 16
       },
@@ -3120,11 +3125,6 @@
       {
         "type": "item",
         "item": "MM_SOUL_NPC_PLAYGROUND_SCRUBS",
-        "height": 16
-      },
-      {
-        "type": "item",
-        "item": "MM_SOUL_NPC_POE_COLLECTOR",
         "height": 16
       },
       {
@@ -3502,6 +3502,11 @@
       },
       {
         "type": "item",
+        "item": "OOT_RUSTY_TREASURE",
+        "height": 16
+      },
+      {
+        "type": "item",
         "item": "OOT_RUSTY_CHILD_POTION",
         "height": 16
       },
@@ -3513,11 +3518,6 @@
       {
         "type": "item",
         "item": "OOT_RUSTY_MASK",
-        "height": 16
-      },
-      {
-        "type": "item",
-        "item": "OOT_RUSTY_TREASURE",
         "height": 16
       },
       {
@@ -3674,12 +3674,12 @@
       },
       {
         "type": "item",
-        "item": "MM_RUSTY_RANCH",
+        "item": "MM_RUSTY_ROMANI",
         "height": 16
       },
       {
         "type": "item",
-        "item": "MM_RUSTY_ROMANI",
+        "item": "MM_RUSTY_RANCH",
         "height": 16
       },
       {
