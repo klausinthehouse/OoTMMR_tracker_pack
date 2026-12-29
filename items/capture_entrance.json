@@ -1366,6 +1366,12 @@
       "codes": "OOT_entrance_overworld_hf"
     },
     {
+      "name": "MM Ikana Canyon Castle",
+      "type": "toggle",
+      "img": "images/entrance_overworld_castle.png",
+      "codes": "MM_entrance_overworld_castle"
+    },
+    {
       "name": "MM Ikana Canyon lower",
       "type": "toggle",
       "img": "images/entrance_overworld_ic_lwr.png",
@@ -1687,61 +1693,71 @@
     {
       "name": "MM Owl Great Bay",
       "type": "toggle",
-      "img": "images/entrance_owl_bay.png",
+      "img": "images/activated_owl_statue.png",
+      "img_mods": "overlay|images/overlay_bay_owl.png",
       "codes": "MM_entrance_owl_bay"
     },
     {
       "name": "MM Owl Zora Cape",
       "type": "toggle",
-      "img": "images/entrance_owl_cape.png",
+      "img": "images/activated_owl_statue.png",
+      "img_mods": "overlay|images/overlay_cape_owl.png",
       "codes": "MM_entrance_owl_cape"
     },
     {
       "name": "MM Owl Ikana Canyon",
       "type": "toggle",
-      "img": "images/entrance_owl_ikana.png",
+      "img": "images/activated_owl_statue.png",
+      "img_mods": "overlay|images/overlay_ikana_owl.png",
       "codes": "MM_entrance_owl_ikana"
     },
     {
       "name": "MM Owl Milk Road",
       "type": "toggle",
-      "img": "images/entrance_owl_milk.png",
+      "img": "images/activated_owl_statue.png",
+      "img_mods": "overlay|images/overlay_milk_owl.png",
       "codes": "MM_entrance_owl_milk"
     },
     {
       "name": "MM Owl Mountain Village",
       "type": "toggle",
-      "img": "images/entrance_owl_mtn.png",
+      "img": "images/activated_owl_statue.png",
+      "img_mods": "overlay|images/overlay_mountain_owl.png",
       "codes": "MM_entrance_owl_mtn"
     },
     {
       "name": "MM Owl Snowhead",
       "type": "toggle",
-      "img": "images/entrance_owl_snow.png",
+      "img": "images/activated_owl_statue.png",
+      "img_mods": "overlay|images/overlay_snow_owl.png",
       "codes": "MM_entrance_owl_snow"
     },
     {
       "name": "MM Owl Stone Tower",
       "type": "toggle",
-      "img": "images/entrance_owl_stone.png",
+      "img": "images/activated_owl_statue.png",
+      "img_mods": "overlay|images/overlay_stone_owl.png",
       "codes": "MM_entrance_owl_stone"
     },
     {
       "name": "MM Owl Southern Swamp",
       "type": "toggle",
-      "img": "images/entrance_owl_swmp.png",
+      "img": "images/activated_owl_statue.png",
+      "img_mods": "overlay|images/overlay_swamp_owl.png",
       "codes": "MM_entrance_owl_swmp"
     },
     {
       "name": "MM Owl Clock Town",
       "type": "toggle",
-      "img": "images/entrance_owl_town.png",
+      "img": "images/activated_owl_statue.png",
+      "img_mods": "overlay|images/overlay_town_owl.png",
       "codes": "MM_entrance_owl_town"
     },
     {
       "name": "MM Owl Woodfall",
       "type": "toggle",
-      "img": "images/entrance_owl_wood.png",
+      "img": "images/activated_owl_statue.png",
+      "img_mods": "overlay|images/overlay_wood_owl.png",
       "codes": "MM_entrance_owl_wood"
     },
 
@@ -2017,6 +2033,92 @@
       "type": "toggle",
       "img": "images/items/mm_elegy.png",
       "codes": "MM_songevents_song_elegy"
+    },
+
+    {
+      "name": "Ocarina of Time Label",
+      "type": "static",
+      "img": "images/label-OOT.png",
+      "codes": "Label-OOT"
+    },
+    {
+      "name": "Hyrule Label",
+      "type": "static",
+      "img": "images/label-H.png",
+      "codes": "Label-H"
+    },
+    {
+      "name": "Kokiri Forest Label",
+      "type": "static",
+      "img": "images/label-KF.png",
+      "codes": "Label-KF"
+    },
+    {
+      "name": "Kakariko Label",
+      "type": "static",
+      "img": "images/label-KAK.png",
+      "codes": "Label-KAK"
+    },
+    {
+      "name": "Death Mountain Label",
+      "type": "static",
+      "img": "images/label-DM.png",
+      "codes": "Label-DM"
+    },
+    {
+      "name": "Lake and River Label",
+      "type": "static",
+      "img": "images/label-LH.png",
+      "codes": "Label-LH"
+    },
+    {
+      "name": "Gerudo Desert Label",
+      "type": "static",
+      "img": "images/label-G.png",
+      "codes": "Label-G"
+    },
+    
+    {
+      "name": "Majoras Mask Label",
+      "type": "static",
+      "img": "images/label-MM.png",
+      "codes": "Label-MM"
+    },
+    {
+      "name": "Termina Label",
+      "type": "static",
+      "img": "images/label-T.png",
+      "codes": "Label-T"
+    },
+    {
+      "name": "Milk Road Label",
+      "type": "static",
+      "img": "images/label-MR.png",
+      "codes": "Label-MR"
+    },
+    {
+      "name": "Southern Swamp Label",
+      "type": "static",
+      "img": "images/label-SS.png",
+      "codes": "Label-SS"
+    },
+    {
+      "name": "Mountain Label",
+      "type": "static",
+      "img": "images/label-M.png",
+      "codes": "Label-M"
+    },
+    {
+      "name": "Great Bay Label",
+      "type": "static",
+      "img": "images/label-GB.png",
+      "codes": "Label-GB"
+    },
+    {
+      "name": "Ikana Label",
+      "type": "static",
+      "img": "images/label-I.png",
+      "codes": "Label-I"
     }
 
 

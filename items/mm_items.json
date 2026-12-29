@@ -149,7 +149,7 @@
   {
     "name": "Bombers Notebook",
     "type": "toggle",
-    "img": "images/items/Bombers_Notebook.png",
+    "img": "images/items/mm_bomber.png",
     "codes": "MM_BOMBERS"
   },
   {
@@ -1141,7 +1141,7 @@
     "codes": "MM_MASK_TROUPE_LEADER,MM_MASK_REGULAR,MM_MASK"
   },
   {
-    "name": "Odolwa Remains",
+    "name": "Odolwas Remains",
     "type": "toggle",
     "img": "images/items/mm_odolwa.png",
     "codes": "mm_odolwa,mm_odolwaremains,mm_odolwa_remains,MM_BOSS_REMAIN"

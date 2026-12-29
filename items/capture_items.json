@@ -15,95 +15,37 @@
     "name": "Child Trade Weird Egg",
     "type": "toggle",
     "img": "images/egg.png",
-    "img_mods": "overlay|images/overlay_child.png",
-    "codes": "capture_childegg"
+    "codes": "capture_egg"
   },
   {
-    "name": "Child Trade Cucco",
+    "name": "Trade Cucco",
     "type": "toggle",
     "img": "images/cucco.png",
-    "img_mods": "overlay|images/overlay_child.png",
-    "codes": "capture_childcucco"
+    "codes": "capture_cucco"
   },
   {
     "name": "Child Trade Letter",
     "type": "toggle",
     "img": "images/letter.png",
-    "codes": "capture_letter"
+    "codes": "capture_zelda"
   },
   {
-    "name": "Child Trade Letter shown",
-    "type": "toggle",
-    "img": "images/sold_out.png",
-    "codes": "capture_lettershown"
-  },
-  {
-    "name": "Child Trade Keaton",
+    "name": "Keaton Mask",
     "type": "toggle",
     "img": "images/keaton.png",
     "codes": "capture_keaton"
   },
   {
-    "name": "Child Trade Keaton sold",
-    "type": "toggle",
-    "img": "images/sold_out.png",
-    "codes": "capture_keatonsold"
-  },
-  {
-    "name": "Child Trade Skullmask",
-    "type": "toggle",
-    "img": "images/skull.png",
-    "codes": "capture_skullmask"
-  },
-  {
-    "name": "Child Trade Skull sold",
-    "type": "toggle",
-    "img": "images/sold_out.png",
-    "codes": "capture_skullsold"
-  },
-  {
-    "name": "Child Trade Spooky",
-    "type": "toggle",
-    "img": "images/spooky.png",
-    "codes": "capture_spooky"
-  },
-  {
-    "name": "Child Trade Spooky sold",
-    "type": "toggle",
-    "img": "images/sold_out.png",
-    "codes": "capture_spookysold"
-  },
-  {
-    "name": "Child Trade Bunny",
+    "name": "Bunny Mask",
     "type": "toggle",
     "img": "images/bunny.png",
     "codes": "capture_bunny"
   },
   {
-    "name": "Child Trade Bunny sold",
-    "type": "toggle",
-    "img": "images/sold_out.png",
-    "codes": "capture_bunnysold"
-  },
-  {
-    "name": "Child Trade Truth",
+    "name": "Mask of Truth",
     "type": "toggle",
     "img": "images/truth.png",
     "codes": "capture_truth"
-  },
-  {
-    "name": "Adult Trade Pocket Egg",
-    "type": "toggle",
-    "img": "images/egg.png",
-    "img_mods": "overlay|images/overlay_adult.png",
-    "codes": "capture_adultegg"
-  },
-  {
-    "name": "Adult Trade Cucco",
-    "type": "toggle",
-    "img": "images/cucco.png",
-    "img_mods": "overlay|images/overlay_adult.png",
-    "codes": "capture_adultcucco"
   },
   {
     "name": "Adult Trade Cojiro",
@@ -158,5 +100,845 @@
     "type": "toggle",
     "img": "images/claim.png",
     "codes": "capture_claim"
+  },
+  {
+    "name": "Stick Upgrade",
+    "type": "toggle",
+    "img": "images/deku_stick.png",
+    "codes": "capture_sticks"
+  },
+  {
+    "name": "Deku Nut Upgrade",
+    "type": "toggle",
+    "img": "images/nut.png",
+    "codes": "capture_nuts"
+  },
+  {
+    "name": "Bomb Bag",
+    "type": "toggle",
+    "img": "images/bomb.png",
+    "codes": "capture_bombs"
+  },
+  {
+    "name": "Bow",
+    "type": "toggle",
+    "img": "images/bow.png",
+    "codes": "capture_bow"
+  },
+  {
+    "name": "Fire Arrows",
+    "type": "toggle",
+    "img": "images/arrow_fire.png",
+    "codes": "capture_firearrow"
+  },
+  {
+    "name": "Dins Fire",
+    "type": "toggle",
+    "img": "images/din.png",
+    "codes": "capture_dinsfire"
+  },
+  {
+    "name": "Kokiri Sword",
+    "type": "toggle",
+    "img": "images/sword1.png",
+    "codes": "capture_sword1"
+  },
+  {
+    "name": "Master Sword",
+    "type": "toggle",
+    "img": "images/sword2.png",
+    "codes": "capture_sword2"
+  },
+  {
+    "name": "Biggoron Sword",
+    "type": "toggle",
+    "img": "images/sword3.png",
+    "codes": "capture_sword3"
+  },
+  {
+    "name": "Slingshot",
+    "type": "toggle",
+    "img": "images/slingshot.png",
+    "codes": "capture_slingshot"
+  },
+  {
+    "name": "Ocarina",
+    "type": "toggle",
+    "img": "images/ocarina.png",
+    "codes": "capture_ocarina"
+  },
+  {
+    "name": "Bombchu Bag",
+    "type": "toggle",
+    "img": "images/bombchu.png",
+    "codes": "capture_bombchu"
+  },
+  {
+    "name": "Hookshot",
+    "type": "toggle",
+    "img": "images/hookshotd.png",
+    "codes": "capture_hookshot"
+  },
+  {
+    "name": "Ice Arrows",
+    "type": "toggle",
+    "img": "images/arrow_ice.png",
+    "codes": "capture_icearrow"
+  },
+  {
+    "name": "Farores Wind",
+    "type": "toggle",
+    "img": "images/farore.png",
+    "codes": "capture_faroreswind"
+  },
+  {
+    "name": "Deku Shield",
+    "type": "toggle",
+    "img": "images/shield1.png",
+    "codes": "capture_shield1"
+  },
+  {
+    "name": "Hylia Shield",
+    "type": "toggle",
+    "img": "images/shield2.png",
+    "codes": "capture_shield2"
+  },
+  {
+    "name": "Mirror Shield",
+    "type": "toggle",
+    "img": "images/shield3.png",
+    "codes": "capture_shield3"
+  },
+  {
+    "name": "Hero Shield",
+    "type": "toggle",
+    "img": "images/items/mm_shield.png",
+    "codes": "capture_mmshield"
+  },
+  {
+    "name": "Mirror Shield MM",
+    "type": "toggle",
+    "img": "images/items/mm_mirror.png",
+    "codes": "capture_mmmirror"
+  },
+  {
+    "name": "Boomerang",
+    "type": "toggle",
+    "img": "images/boomerang.png",
+    "codes": "capture_boomerang"
+  },
+  {
+    "name": "Lens of Truth",
+    "type": "toggle",
+    "img": "images/lens.png",
+    "codes": "capture_lens"
+  },
+  {
+    "name": "Magic Beans",
+    "type": "toggle",
+    "img": "images/bean.png",
+    "codes": "capture_beans"
+  },
+  {
+    "name": "Megaton Hammer",
+    "type": "toggle",
+    "img": "images/hammer.png",
+    "codes": "capture_hammer"
+  },
+  {
+    "name": "Light Arrows",
+    "type": "toggle",
+    "img": "images/arrow_light.png",
+    "codes": "capture_lightarrow"
+  },
+  {
+    "name": "Nayrus Love",
+    "type": "toggle",
+    "img": "images/nayru.png",
+    "codes": "capture_nayruslove"
+  },
+  {
+    "name": "Goron Bracelet",
+    "type": "toggle",
+    "img": "images/lift1.png",
+    "codes": "capture_lift1"
+  },
+  {
+    "name": "Silver Gauntlets",
+    "type": "toggle",
+    "img": "images/lift2.png",
+    "codes": "capture_lift2"
+  },
+  {
+    "name": "Golden Gauntlets",
+    "type": "toggle",
+    "img": "images/lift3.png",
+    "codes": "capture_lift3"
+  },
+  {
+    "name": "Red or blue Potion",
+    "type": "toggle",
+    "img": "images/bottle_redblue.png",
+    "codes": "capture_potion"
+  },
+  {
+    "name": "Blue Fire",
+    "type": "toggle",
+    "img": "images/bottle_fire.png",
+    "codes": "capture_bluefire"
+  },
+  {
+    "name": "Chateu Romani",
+    "type": "toggle",
+    "img": "images/items/mm_chateau.png",
+    "codes": "capture_chateau"
+  },
+  {
+    "name": "Gold Dust",
+    "type": "toggle",
+    "img": "images/items/mm_dust.png",
+    "codes": "capture_golddust"
+  },
+  {
+    "name": "Goron Tunic",
+    "type": "toggle",
+    "img": "images/redtunic.png",
+    "codes": "capture_redtunic"
+  },
+  {
+    "name": "Zora Tunic",
+    "type": "toggle",
+    "img": "images/bluetunic.png",
+    "codes": "capture_bluetunic"
+  },
+  {
+    "name": "Iron Boots",
+    "type": "toggle",
+    "img": "images/ironboots.png",
+    "codes": "capture_ironboots"
+  },
+  {
+    "name": "Zora Tunic",
+    "type": "toggle",
+    "img": "images/hoverboots.png",
+    "codes": "capture_hoverboots"
+  },
+  {
+    "name": "Zeldas Lullaby",
+    "type": "toggle",
+    "img": "images/song_zelda.png",
+    "codes": "capture_lullaby"
+  },
+  {
+    "name": "Eponas Song",
+    "type": "toggle",
+    "img": "images/song_epona.png",
+    "codes": "capture_epona"
+  },
+  {
+    "name": "Sarias Song",
+    "type": "toggle",
+    "img": "images/song_saria.png",
+    "codes": "capture_saria"
+  },
+  {
+    "name": "Suns Song",
+    "type": "toggle",
+    "img": "images/song_sun.png",
+    "codes": "capture_sun"
+  },
+  {
+    "name": "Song of Time",
+    "type": "toggle",
+    "img": "images/song_time.png",
+    "codes": "capture_time"
+  },
+  {
+    "name": "Song of Storms",
+    "type": "toggle",
+    "img": "images/song_storms.png",
+    "codes": "capture_storm"
+  },
+  {
+    "name": "Magic Upgraf",
+    "type": "toggle",
+    "img": "images/magic2.png",
+    "codes": "capture_magic"
+  },
+  {
+    "name": "Wallet",
+    "type": "toggle",
+    "img": "images/items/mm_giantwallet.png",
+    "codes": "capture_wallet"
+  },
+  {
+    "name": "Minuet of Forest",
+    "type": "toggle",
+    "img": "images/song_minuet.png",
+    "codes": "capture_minuet"
+  },
+  {
+    "name": "Bolero of Fire",
+    "type": "toggle",
+    "img": "images/song_bolero.png",
+    "codes": "capture_bolero"
+  },
+  {
+    "name": "Serenade of Water",
+    "type": "toggle",
+    "img": "images/song_serenade.png",
+    "codes": "capture_serenade"
+  },
+  {
+    "name": "Nocturne of Shadow",
+    "type": "toggle",
+    "img": "images/song_nocturne.png",
+    "codes": "capture_nocturne"
+  },
+  {
+    "name": "Requiem of Spirits",
+    "type": "toggle",
+    "img": "images/song_requiem.png",
+    "codes": "capture_requiem"
+  },
+  {
+    "name": "Prelude of Light",
+    "type": "toggle",
+    "img": "images/song_prelude.png",
+    "codes": "capture_prelude"
+  },
+  {
+    "name": "Gerudo Card",
+    "type": "toggle",
+    "img": "images/gerudocard.png",
+    "codes": "capture_card"
+  },
+  {
+    "name": "Triforce Piece",
+    "type": "toggle",
+    "img": "images/triforce_piece.png",
+    "codes": "capture_triforce"
+  },
+  {
+    "name": "Progressive Scale",
+    "type": "toggle",
+    "img": "images/scale1.png",
+    "codes": "capture_scale"
+  },
+  {
+    "name": "Shovel",
+    "type": "toggle",
+    "img": "images/shovel.png",
+    "codes": "capture_shovel"
+  },
+  {
+    "name": "Clock",
+    "type": "toggle",
+    "img": "images/clock.png",
+    "codes": "capture_clock"
+  },
+  {
+    "name": "Skeleton Key",
+    "type": "toggle",
+    "img": "images/key_skeleton.png",
+    "codes": "capture_skeleton"
+  },
+  {
+    "name": "Magical Rupee",
+    "type": "toggle",
+    "img": "images/magical.png",
+    "codes": "capture_magical"
+  },
+  {
+    "name": "Platinum Token",
+    "type": "toggle",
+    "img": "images/platinum.png",
+    "codes": "capture_platinum"
+  },
+  {
+    "name": "Transcendent Fairy",
+    "type": "toggle",
+    "img": "images/items/mm_transcendent_fairy.png",
+    "codes": "capture_trans"
+  },
+  {
+    "name": "A Button",
+    "type": "toggle",
+    "img": "images/button_a.png",
+    "codes": "capture_abutton"
+  },
+  {
+    "name": "C-Down Button",
+    "type": "toggle",
+    "img": "images/button_down.png",
+    "codes": "capture_downbutton"
+  },
+  {
+    "name": "C-Left Button",
+    "type": "toggle",
+    "img": "images/button_left.png",
+    "codes": "capture_leftbutton"
+  },
+  {
+    "name": "C-Right Button",
+    "type": "toggle",
+    "img": "images/button_right.png",
+    "codes": "capture_rightbutton"
+  },
+  {
+    "name": "C-Up Button",
+    "type": "toggle",
+    "img": "images/button_up.png",
+    "codes": "capture_upbutton"
+  },
+  {
+    "name": "Skull Mask",
+    "type": "toggle",
+    "img": "images/skull.png",
+    "codes": "capture_skull"
+  },
+  {
+    "name": "Spooky Mask",
+    "type": "toggle",
+    "img": "images/spooky.png",
+    "codes": "capture_spooky"
+  },
+  {
+    "name": "Gerudo Mask",
+    "type": "toggle",
+    "img": "images/gerudo.png",
+    "codes": "capture_gerudo"
+  },
+  {
+    "name": "Kokiri Emerald",
+    "type": "toggle",
+    "img": "images/emerald.png",
+    "codes": "capture_emerald"
+  },
+  {
+    "name": "Goron Ruby",
+    "type": "toggle",
+    "img": "images/ruby.png",
+    "codes": "capture_ruby"
+  },
+  {
+    "name": "Zora Smaragd",
+    "type": "toggle",
+    "img": "images/sapphire.png",
+    "codes": "capture_sapphire"
+  },
+  {
+    "name": "Forest Medallion",
+    "type": "toggle",
+    "img": "images/forestmedallion.png",
+    "codes": "capture_forest"
+  },
+  {
+    "name": "Fire Medallion",
+    "type": "toggle",
+    "img": "images/firemedallion.png",
+    "codes": "capture_fire"
+  },
+  {
+    "name": "Water Medallion",
+    "type": "toggle",
+    "img": "images/watermedallion.png",
+    "codes": "capture_water"
+  },
+  {
+    "name": "Shadow Medallion",
+    "type": "toggle",
+    "img": "images/shadowmedallion.png",
+    "codes": "capture_shadow"
+  },
+  {
+    "name": "Spirit Medallion",
+    "type": "toggle",
+    "img": "images/spiritmedallion.png",
+    "codes": "capture_spirit"
+  },
+  {
+    "name": "Light Medallion",
+    "type": "toggle",
+    "img": "images/lightmedallion.png",
+    "codes": "capture_light"
+  },
+  {
+    "name": "Fairy Sword",
+    "type": "toggle",
+    "img": "images/items/mm_fairysword.png",
+    "codes": "capture_fairysword"
+  },
+  {
+    "name": "Spin Attack Upgrade",
+    "type": "toggle",
+    "img": "images/spin.png",
+    "codes": "capture_spin"
+  },
+  {
+    "name": "Powder Keg",
+    "type": "toggle",
+    "img": "images/items/mm_keg.png",
+    "codes": "capture_keg"
+  },
+  {
+    "name": "Sonata of Awakening",
+    "type": "toggle",
+    "img": "images/items/mm_sonata.png",
+    "codes": "capture_sonata"
+  },
+  {
+    "name": "Goron Lullaby",
+    "type": "toggle",
+    "img": "images/items/mm_lullaby.png",
+    "codes": "capture_goron"
+  },
+  {
+    "name": "New Wave Bossanova",
+    "type": "toggle",
+    "img": "images/items/mm_bossanova.png",
+    "codes": "capture_bossanova"
+  },
+  {
+    "name": "Elegy of Emptiness",
+    "type": "toggle",
+    "img": "images/items/mm_elegy.png",
+    "codes": "capture_elegy"
+  },
+  {
+    "name": "Oath to Order",
+    "type": "toggle",
+    "img": "images/items/mm_oath.png",
+    "codes": "capture_oath"
+  },
+  {
+    "name": "Song of Healing",
+    "type": "toggle",
+    "img": "images/items/mm_healing.png",
+    "codes": "capture_healing"
+  },
+  {
+    "name": "Song of Soaring",
+    "type": "toggle",
+    "img": "images/items/mm_soaring.png",
+    "codes": "capture_soaring"
+  },
+  {
+    "name": "Picto Box",
+    "type": "toggle",
+    "img": "images/items/mm_box.png",
+    "codes": "capture_pictobox"
+  },
+  {
+    "name": "Moon Tear",
+    "type": "toggle",
+    "img": "images/items/mm_tear.png",
+    "codes": "capture_tear"
+  },
+  {
+    "name": "Double Defense",
+    "type": "toggle",
+    "img": "images/DD.png",
+    "codes": "capture_dd"
+  },
+  {
+    "name": "Room Key",
+    "type": "toggle",
+    "img": "images/items/mm_roomkey.png",
+    "codes": "capture_roomkey"
+  },
+  {
+    "name": "Town Title Deed",
+    "type": "toggle",
+    "img": "images/items/mm_deed1.png",
+    "codes": "capture_deed1"
+  },
+  {
+    "name": "Swamp Title Deed",
+    "type": "toggle",
+    "img": "images/items/mm_deed2.png",
+    "codes": "capture_deed2"
+  },
+  {
+    "name": "Mountain Title Deed",
+    "type": "toggle",
+    "img": "images/items/mm_deed3.png",
+    "codes": "capture_deed3"
+  },
+  {
+    "name": "Ocean Title Deed",
+    "type": "toggle",
+    "img": "images/items/mm_deed4.png",
+    "codes": "capture_deed4"
+  },
+  {
+    "name": "Pendant of Memories",
+    "type": "toggle",
+    "img": "images/items/mm_pendant.png",
+    "codes": "capture_pendant"
+  },
+  {
+    "name": "Letter to Kafei",
+    "type": "toggle",
+    "img": "images/items/mm_letter.png",
+    "codes": "capture_letter"
+  },
+  {
+    "name": "Delivery to Mama",
+    "type": "toggle",
+    "img": "images/items/mm_delivery.png",
+    "codes": "capture_delivery"
+  },
+  {
+    "name": "Postmans Hat",
+    "type": "toggle",
+    "img": "images/items/mm_postman.png",
+    "codes": "capture_postman"
+  },
+  {
+    "name": "All-Nights-Mask",
+    "type": "toggle",
+    "img": "images/items/mm_allnight.png",
+    "codes": "capture_allnight"
+  },
+  {
+    "name": "Blast Mask",
+    "type": "toggle",
+    "img": "images/items/mm_blast.png",
+    "codes": "capture_blast"
+  },
+  {
+    "name": "Stone Mask",
+    "type": "toggle",
+    "img": "images/items/mm_stone.png",
+    "codes": "capture_stone"
+  },
+  {
+    "name": "Great Fairy Mask",
+    "type": "toggle",
+    "img": "images/items/mm_greatfairy.png",
+    "codes": "capture_greatfairy"
+  },
+  {
+    "name": "Deku Mask",
+    "type": "toggle",
+    "img": "images/items/mm_deku.png",
+    "codes": "capture_deku"
+  },
+  {
+    "name": "Bremen Mask",
+    "type": "toggle",
+    "img": "images/items/mm_bremen.png",
+    "codes": "capture_bremen"
+  },
+  {
+    "name": "Don Gero Mask",
+    "type": "toggle",
+    "img": "images/items/mm_dongero.png",
+    "codes": "capture_dongero"
+  },
+  {
+    "name": "Mask of Scents",
+    "type": "toggle",
+    "img": "images/items/mm_scents.png",
+    "codes": "capture_scents"
+  },
+  {
+    "name": "Goron Mask",
+    "type": "toggle",
+    "img": "images/items/mm_goron.png",
+    "codes": "capture_goron"
+  },
+  {
+    "name": "Romani Mask",
+    "type": "toggle",
+    "img": "images/items/mm_romanimask.png",
+    "codes": "capture_romani"
+  },
+  {
+    "name": "Circus Leader Mask",
+    "type": "toggle",
+    "img": "images/items/mm_troupe.png",
+    "codes": "capture_sadge"
+  },
+  {
+    "name": "Kafeis Mask",
+    "type": "toggle",
+    "img": "images/items/mm_kafeimask.png",
+    "codes": "capture_kafei"
+  },
+  {
+    "name": "Couples Mask",
+    "type": "toggle",
+    "img": "images/items/mm_couple.png",
+    "codes": "capture_couple"
+  },
+  {
+    "name": "Zora Mask",
+    "type": "toggle",
+    "img": "images/items/mm_zora.png",
+    "codes": "capture_zora"
+  },
+  {
+    "name": "Kamaros Mask",
+    "type": "toggle",
+    "img": "images/items/mm_kamaro.png",
+    "codes": "capture_kamaro"
+  },
+  {
+    "name": "Gibdos Mask",
+    "type": "toggle",
+    "img": "images/items/mm_gibdo.png",
+    "codes": "capture_gibdo"
+  },
+  {
+    "name": "Garos Mask",
+    "type": "toggle",
+    "img": "images/items/mm_garo.png",
+    "codes": "capture_garo"
+  },
+  {
+    "name": "Captains Hat",
+    "type": "toggle",
+    "img": "images/items/mm_captain.png",
+    "codes": "capture_captain"
+  },
+  {
+    "name": "Giants Mask",
+    "type": "toggle",
+    "img": "images/items/mm_giant.png",
+    "codes": "capture_giant"
+  },
+  {
+    "name": "Fierce Deity Mask",
+    "type": "toggle",
+    "img": "images/items/mm_fiercedeity.png",
+    "codes": "capture_deity"
+  },
+  {
+    "name": "Adult Mask",
+    "type": "toggle",
+    "img": "images/Adult_Mask.png",
+    "codes": "capture_adult"
+  },
+  {
+    "name": "Bombers' Notebook ",
+    "type": "toggle",
+    "img": "images/items/mm_bomber.png",
+    "codes": "capture_notebook"
+  },
+  {
+    "name": "Town Fairy",
+    "type": "toggle",
+    "img": "images/items/mm_clocktown_stray_fairy.png",
+    "codes": "capture_townfairy"
+  },
+  {
+    "name": "Soaring Owl",
+    "type": "toggle",
+    "img": "images/activated_owl_statue.png",
+    "codes": "capture_owl"
+  },
+  {
+    "name": "Odolwa's Remains",
+    "type": "toggle",
+    "img": "images/items/mm_odolwa.png",
+    "codes": "capture_odolwa"
+  },
+  {
+    "name": "Goht's Remains",
+    "type": "toggle",
+    "img": "images/items/mm_goht.png",
+    "codes": "capture_goht"
+  },
+  {
+    "name": "Gyorg's Remains",
+    "type": "toggle",
+    "img": "images/items/mm_gyorg.png",
+    "codes": "capture_gyorg"
+  },
+  {
+    "name": "Twinmold's Remains",
+    "type": "toggle",
+    "img": "images/items/mm_twinmold.png",
+    "codes": "capture_twinmold"
+  },
+  {
+    "name": "Rusty Key",
+    "type": "toggle",
+    "img": "images/rusted_key.png",
+    "codes": "capture_rust"
+  },
+  {
+    "name": "NPC Soul",
+    "type": "toggle",
+    "img": "images/system/soul_NPC.png",
+    "codes": "capture_NPC"
+  },
+  {
+    "name": "Enemy Soul",
+    "type": "toggle",
+    "img": "images/system/soul_enemy.png",
+    "codes": "capture_enemy"
+  },
+  {
+    "name": "Boss Soul",
+    "type": "toggle",
+    "img": "images/system/soul_boss.png",
+    "codes": "capture_boss"
+  },
+  {
+    "name": "Animal Soul",
+    "type": "toggle",
+    "img": "images/system/soul_animal.png",
+    "codes": "capture_animal"
+  },
+  {
+    "name": "Misc. Soul",
+    "type": "toggle",
+    "img": "images/system/soul_misc.png",
+    "codes": "capture_misc"
+  },
+  {
+    "name": "Red Coin",
+    "type": "toggle",
+    "img": "images/coin_red.png",
+    "codes": "capture_redcoin"
+  },
+  {
+    "name": "Green Coin",
+    "type": "toggle",
+    "img": "images/coin_green.png",
+    "codes": "capture_greencoin"
+  },
+  {
+    "name": "Blue Coin",
+    "type": "toggle",
+    "img": "images/coin_blue.png",
+    "codes": "capture_bluecoin"
+  },
+  {
+    "name": "Yellow Coin",
+    "type": "toggle",
+    "img": "images/coin_yellow.png",
+    "codes": "capture_yellowcoin"
+  },
+  {
+    "name": "OOT Skulltula Token",
+    "type": "toggle",
+    "img": "images/system/skulltula_token_gray.png",
+    "codes": "capture_goldtoken"
+  },
+  {
+    "name": "Swaamp Skulltula Token",
+    "type": "toggle",
+    "img": "images/items/mm_skulltulla_woodfall.png",
+    "codes": "capture_swamptoken"
+  },
+  {
+    "name": "Ocean Skulltula Token",
+    "type": "toggle",
+    "img": "images/items/mm_skulltulla_greatbay.png",
+    "codes": "capture_oceantoken"
   }
 ]
