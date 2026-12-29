@@ -5848,7 +5848,7 @@
               {
                 "name": "Gossip-Hint",
                 "access_rules": [
-                  "$oot|Death Mountain Crater Gossip Stone"
+                  "$oot|Death Mountain Crater Grotto Gossip Stone"
                 ],
                 "chest_unopened_img": "images/gossip_stone.png",
                 "chest_opened_img": "images/gossip_stone_check.png",
@@ -5857,7 +5857,7 @@
               {
                 "name": "Gossip-Fairy",
                 "access_rules": [
-                  "$oot|Death Mountain Crater Gossip Fairy"
+                  "$oot|Death Mountain Crater Grotto Gossip Fairy"
                 ],
                 "visibility_rules": [
                   "setting_GossipFairyShuffleOot_overworld"
@@ -5869,7 +5869,7 @@
               {
                 "name": "Gossip-Big Fairy",
                 "access_rules": [
-                  "$oot|Death Mountain Crater Gossip Big Fairy"
+                  "$oot|Death Mountain Crater Grotto Gossip Big Fairy"
                 ],
                 "visibility_rules": [
                   "setting_GossipBigFairyShuffleOot_overworld"

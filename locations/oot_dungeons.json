@@ -488,7 +488,7 @@
         "item_count": 1
       },
       {
-        "name": "Grass Room",
+        "name": "Grass in Compass Room",
         "short_name": "Compass",
         "access_rules": [
           "$ootmq|MQ Deku Tree Grass Compass Room 1"
@@ -665,7 +665,7 @@
         "item_count": 3
       },
       {
-        "name": "Deku Scrub",
+        "name": "Ledge Scrub",
         "access_rules": [
           "$ootmq|MQ Deku Tree Scrub"
         ],
@@ -677,7 +677,7 @@
         "item_count": 1
       },
       {
-        "name": "Basement Ledge Grass",
+        "name": "Ledge Grass",
         "short_name": "Basement Upper",
         "access_rules": [
           "$ootmq|MQ Deku Tree Grass Basement Upper 1"
@@ -691,7 +691,7 @@
       },
       {
         "name": "Pre-Boss Room Grass",
-        "short_name": "Pre-Boss",
+        "short_name": "Pre-Boss (Code 312)",
         "access_rules": [
           "$ootmq|MQ Deku Tree Grass Room Before Boss 1"
         ],
@@ -1195,19 +1195,6 @@
         "item_count": 1
       },
       {
-        "name": "Pots near Stairs",
-        "short_name": "Near Stairs",
-        "access_rules": [
-          "$oot|Dodongo Cavern Pot Stairs Pot 1"
-        ],
-        "visibility_rules": [
-          "setting_shufflePotsOot_dungeon,setting_mq_DodongoCavern_false"
-        ],
-        "chest_unopened_img": "images/pot.png",
-        "chest_opened_img": "images/pot_grey.png",
-        "item_count": 4
-      },
-      {
         "name": "GS Alcove Above Stairs",
         "short_name": "Above Stairs",
         "access_rules": [
@@ -1398,8 +1385,8 @@
         "item_count": 1
       },
       {
-        "name": "GS Back Room",
-        "short_name": "Back Room",
+        "name": "GS Boss Loop",
+        "short_name": "Boss Loop",
         "access_rules": [
           "$oot|Dodongo Cavern GS Near Boss"
         ],
@@ -1441,7 +1428,7 @@
         "name": "Lobby Boulders Downstairs", 
         "short_name": "Lobby lower",                   
         "access_rules": [
-          "$oot|MQ dodongo Cavern Lobby Boulders"
+          "$oot|MQ Dodongo Cavern Lobby Boulders"
         ],
         "visibility_rules": [
           "setting_BoulderOot_dungeon,setting_mq_DodongoCavern_true"
@@ -1454,7 +1441,7 @@
         "name": "Lobby Boulders Upstairs", 
         "short_name": "Lobby Upper",                   
         "access_rules": [
-          "$oot|MQ dodongo Cavern Lobby Boulders"
+          "$oot|MQ Dodongo Cavern Lobby Boulders"
         ],
         "visibility_rules": [
           "setting_BoulderOot_dungeon,setting_mq_DodongoCavern_true"
@@ -1486,7 +1473,7 @@
         ],
         "chest_unopened_img": "images/system/silver.png",
         "chest_opened_img": "images/system/blue_check.png",
-        "item_count": 2
+        "item_count": 1
       },
       {
         "name": "SR Downstairs Beamos",
@@ -1515,6 +1502,32 @@
         "item_count": 2
       },
       {
+        "name": "Pots near Stairs",
+        "short_name": "Near Stairs",
+        "access_rules": [
+          "$oot|Dodongo Cavern Pot Stairs Pot 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsOot_dungeon,setting_mq_DodongoCavern_false"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
+      },
+      {
+        "name": "Deku Scrub Staircase",
+        "short_name": "Above Stairs",
+        "access_rules": [
+          "$ootmq|MQ Dodongo Cavern Staircase Scrub"
+        ],
+        "visibility_rules": [
+          "setting_scrubShuffleOot_true,setting_mq_DodongoCavern_true"
+        ],
+        "chest_unopened_img": "images/deku_scrub.png",
+        "chest_opened_img": "images/deku_scrub_grey.png",
+        "item_count": 1
+      },
+      {
         "name": "Silver Rupees Upstairs",
         "short_name": "Upstairs",
         "access_rules": [
@@ -1541,15 +1554,29 @@
         "item_count": 4
       },
       {
-        "name": "Bomb Bag Chest",
-        "short_name": "Bomb Bag",
+        "name": "Compass Chest",
+        "short_name": "Compass",
         "access_rules": [
-          "$ootmq|MQ Dodongo Cavern Bomb Bag Chest"
+          "$ootmq|MQ Dodongo Cavern Compass Chest"
         ],
         "visibility_rules": [
           "setting_mq_DodongoCavern_true"
         ],
+        "chest_unopened_img": "images/chest_brown_compass.png",
         "item_count": 1
+      },
+      {
+        "name": "Compass Chest Room Grass",
+        "short_name": "Compass",
+        "access_rules": [
+          "$ootmq|MQ Dodongo Cavern Grass Compass Room 1"
+        ],
+        "visibility_rules": [
+          "setting_shuffleGrassOot_dungeon,setting_mq_DodongoCavern_true"
+        ],
+        "chest_unopened_img": "images/MM_Grass.png",
+        "chest_opened_img": "images/GrassGreyscale.png",
+        "item_count": 4
       },
       {
         "name": "GS Poe Room",
@@ -1615,19 +1642,6 @@
         "chest_unopened_img": "images/deku_scrub.png",
         "chest_opened_img": "images/deku_scrub_grey.png",
         "item_count": 1
-      },      
-      {
-        "name": "Lower Lizalfos Pots",
-        "short_name": "Lower Lizalfos",
-        "access_rules": [
-          "$ootmq|MQ Dodongo Cavern Pot Miniboss 1"
-        ],
-        "visibility_rules": [
-          "setting_shufflePotsOot_dungeon,setting_mq_DodongoCavern_true"
-        ],
-        "chest_unopened_img": "images/pot.png",
-        "chest_opened_img": "images/pot_grey.png",
-        "item_count": 4
       },
       {
         "name": "Lizalfos Room Heart",
@@ -1680,8 +1694,19 @@
         "item_count": 1
       },
       {
-        "name": "Vanilla Bomb Bag Pots",
-        "short_name": "Pillar",
+        "name": "Bomb Bag Chest",
+        "short_name": "Bomb Bag",
+        "access_rules": [
+          "$ootmq|MQ Dodongo Cavern Bomb Bag Chest"
+        ],
+        "visibility_rules": [
+          "setting_mq_DodongoCavern_true"
+        ],
+        "item_count": 1
+      },
+      {
+        "name": "Torch Pizzle Room Pots",
+        "short_name": "Torch Puzzle",
         "access_rules": [
           "$ootmq|MQ Dodongo Cavern Pot Vanilla Bomb Bag Room 1"
         ],
@@ -1706,8 +1731,8 @@
         "item_count": 1
       },
       {
-        "name": "Deep single Boulder", 
-        "short_name": "Deep Single",                   
+        "name": "Before Miniboss Boulder", 
+        "short_name": "Before Miniboss",                   
         "access_rules": [
           "$oot|MQ dodongo Cavern Boulder before Miniboss"
         ],
@@ -1717,10 +1742,23 @@
         "chest_unopened_img": "images/system/Boulder.png",
         "chest_opened_img": "images/system/Boulder_grey.png",
         "item_count": 1
+      },      
+      {
+        "name": "Upper Lizalfos Pots",
+        "short_name": "Upper Lizalfos",
+        "access_rules": [
+          "$ootmq|MQ Dodongo Cavern Pot Miniboss 1"
+        ],
+        "visibility_rules": [
+          "setting_shufflePotsOot_dungeon,setting_mq_DodongoCavern_true"
+        ],
+        "chest_unopened_img": "images/pot.png",
+        "chest_opened_img": "images/pot_grey.png",
+        "item_count": 4
       },  
       {
-        "name": "Upper Lizalfos Room Crates",
-        "short_name": "Upper Lizalfos",
+        "name": "After Upper Lizalfos Room Crates",
+        "short_name": "After  Lizalfos",
         "access_rules": [
           "$oot|MQ Dodongo Cavern Room After Upper Lizalfos Large Crate 1"
         ],
@@ -1821,31 +1859,6 @@
         "item_count": 2
       },
       {
-        "name": "Compass Chest",
-        "short_name": "Compass",
-        "access_rules": [
-          "$ootmq|MQ Dodongo Cavern Compass Chest"
-        ],
-        "visibility_rules": [
-          "setting_mq_DodongoCavern_true"
-        ],
-        "chest_unopened_img": "images/chest_brown_compass.png",
-        "item_count": 1
-      },
-      {
-        "name": "Compass Chest Room Grass",
-        "short_name": "Compass",
-        "access_rules": [
-          "$ootmq|MQ Dodongo Cavern Grass Compass Room 1"
-        ],
-        "visibility_rules": [
-          "setting_shuffleGrassOot_dungeon,setting_mq_DodongoCavern_true"
-        ],
-        "chest_unopened_img": "images/MM_Grass.png",
-        "chest_opened_img": "images/GrassGreyscale.png",
-        "item_count": 4
-      },
-      {
         "name": "Vanilla Bomb Bag Room Grass",
         "short_name": "Bomb Bag",
         "access_rules": [
@@ -1869,19 +1882,6 @@
         ],
         "chest_unopened_img": "images/heart.png",
         "chest_opened_img": "images/heart_grey.png",
-        "item_count": 1
-      },
-      {
-        "name": "Deku Scrub Staircase",
-        "short_name": "Above Stairs",
-        "access_rules": [
-          "$ootmq|MQ Dodongo Cavern Staircase Scrub"
-        ],
-        "visibility_rules": [
-          "setting_scrubShuffleOot_true,setting_mq_DodongoCavern_true"
-        ],
-        "chest_unopened_img": "images/deku_scrub.png",
-        "chest_opened_img": "images/deku_scrub_grey.png",
         "item_count": 1
       },
       {
@@ -9486,32 +9486,6 @@
         "item_count": 2
       },
       {
-        "name": "Silver Rupee Lobby in Water",
-        "short_name": "Lobby Water",
-        "access_rules": [
-          "$oot|MQ Spirit Temple SR Lobby In Water"
-        ],
-        "visibility_rules": [
-          "setting_SilverRupeeShuffle_true,setting_mq_SpiritTemple_true"
-        ],
-        "chest_unopened_img": "images/system/silver.png",
-        "chest_opened_img": "images/system/blue_check.png",
-        "item_count": 1
-      },
-      {
-        "name": "Silver Rupees Lobby behind Water",
-        "short_name": "Lobby Rocks",
-        "access_rules": [
-          "$oot|MQ Spirit Temple SR Lobby After Water Near Stairs"
-        ],
-        "visibility_rules": [
-          "setting_SilverRupeeShuffle_true,setting_mq_SpiritTemple_true"
-        ],
-        "chest_unopened_img": "images/system/silver.png",
-        "chest_opened_img": "images/system/blue_check.png",
-        "item_count": 2
-      },
-      {
         "name": "Side Room Boulder", 
         "short_name": "Child Crawl",                   
         "access_rules": [
@@ -9738,20 +9712,6 @@
         "short_name": "Right Hand",
         "access_rules": [
           "$oot|Spirit Temple Silver Gauntlets"
-        ],
-        "visibility_rules": [
-          "setting_mq_SpiritTemple_false"
-        ],
-        "item_count": 1
-      },
-      {
-        "name": "Silver Gauntlets Chest",
-        "short_name": "Right Hand",
-        "access_rules": [
-          "$ootmq|Spirit Temple Silver Gauntlets"
-        ],
-        "visibility_rules": [
-          "setting_mq_SpiritTemple_true"
         ],
         "item_count": 1
       },
@@ -10155,6 +10115,32 @@
         ]                
       },
       {
+        "name": "Silver Rupee Lobby in Water",
+        "short_name": "Lobby Water",
+        "access_rules": [
+          "$oot|MQ Spirit Temple SR Lobby In Water"
+        ],
+        "visibility_rules": [
+          "setting_SilverRupeeShuffle_true,setting_mq_SpiritTemple_true"
+        ],
+        "chest_unopened_img": "images/system/silver.png",
+        "chest_opened_img": "images/system/blue_check.png",
+        "item_count": 1
+      },
+      {
+        "name": "Silver Rupees Lobby behind Water",
+        "short_name": "Lobby Rocks",
+        "access_rules": [
+          "$oot|MQ Spirit Temple SR Lobby After Water Near Stairs"
+        ],
+        "visibility_rules": [
+          "setting_SilverRupeeShuffle_true,setting_mq_SpiritTemple_true"
+        ],
+        "chest_unopened_img": "images/system/silver.png",
+        "chest_opened_img": "images/system/blue_check.png",
+        "item_count": 2
+      },
+      {
         "name": "Leever Room Chest",
         "short_name": "Leever",
         "access_rules": [
@@ -10316,7 +10302,7 @@
           "$oot|Spirit Temple Heart 1"
         ],
         "visibility_rules": [
-          "setting_shuffleFreeHeartsOot_dungeon,setting_mq_ShadowTemple_false"
+          "setting_shuffleFreeHeartsOot_dungeon,setting_mq_SpiritTemple_false"
         ],
         "chest_unopened_img": "images/heart.png",
         "chest_opened_img": "images/heart_grey.png",

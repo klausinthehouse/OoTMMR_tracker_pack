@@ -2789,7 +2789,8 @@
           "$mm|Woodfall Temple Dark Chest"
         ],
         "visibility_rules": [
-          "setting_strayFairyChestShuffle_ownDungeon"
+          "setting_strayFairyChestShuffle_ownDungeon",
+          "{MM_gossip_stone}"
         ],
         "item_count": 1
       },

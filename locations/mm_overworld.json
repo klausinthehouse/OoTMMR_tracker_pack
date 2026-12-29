@@ -655,6 +655,7 @@
                   },
                   {
                     "name": "Couple's Mask - Final Night 4:30 AM",
+                    "short_name": "Couple's Mask",
                     "chest_unopened_img": "images/system/unknownmask.png",
                     "chest_opened_img": "images/system/unknownmask_grey.png",
                     "access_rules": [
@@ -4067,8 +4068,8 @@
             "map_locations": [
               {
                 "map": "termina",
-                "x": 728,
-                "y": 326
+                "x": 746,
+                "y": 404
               }
             ]
           },
@@ -4131,8 +4132,8 @@
             "map_locations": [
               {
                 "map": "termina",
-                "x": 750,
-                "y": 326
+                "x": 741,
+                "y": 376
               }
             ]
           },
@@ -5466,7 +5467,7 @@
                 "item_count": 1
               },              
               {
-                "name": "Gather the 5 frogs and beat Snowhead Temple",
+                "name": "Don Geros Choir",
                 "chest_unopened_img": "images/system/heartpiece.png",
                 "chest_opened_img": "images/system/heartpiece_grey.png",
                 "access_rules": [
@@ -6738,6 +6739,19 @@
                      "chest_unopened_img": "images/BigFairy.png",
                     "chest_opened_img": "images/BigFairyGreyscale.png",
                     "item_count": 1
+                   },
+                   {
+                     "name": "Coast Ledge Soil Items", 
+                     "short_name": "Soil Day 1",                   
+                     "access_rules": [
+                      "$mm|Great Bay Coast Ledge Soil"
+                     ],
+                     "visibility_rules": [
+                       "setting_soil_overworld"
+                     ],
+                     "chest_unopened_img": "images/system/blue.png",
+                     "chest_opened_img": "images/system/blue_check.png",                
+                     "item_count": 3
                    }                   
                 ],
                 "map_locations": [

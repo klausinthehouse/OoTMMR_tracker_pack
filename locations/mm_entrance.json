@@ -6850,7 +6850,6 @@
             "map_locations": [
               {
                 "map": "termina_er",
-                    "size": 10,
                     "visibility_rules": [
                       "setting_entrance_overworld"
                    ],
@@ -8022,7 +8021,7 @@
                       "setting_jpLayouts_DP, setting_entrance_grotto"
                    ],
                         "x": 805,
-                        "y": 525
+                        "y": 515
                       }
                     ]
                   },
@@ -11444,8 +11443,8 @@
                     "visibility_rules": [
                       "setting_entrance_grotto"
                     ],
-                "x": 440,
-                "y": 300
+                "x": 425,
+                "y": 295
               }
             ]
           },
@@ -11506,8 +11505,8 @@
                     "visibility_rules": [
                       "setting_entrance_grotto"
                     ],
-                "x": 425,
-                "y": 295
+                "x": 440,
+                "y": 300
               }
             ]
           },
@@ -12526,11 +12525,11 @@
                 ]
               },
               {
-                "name": "Pirate Fortress -> Pirate Fortress Sewers End",
+                "name": "Pirate Fortress -> Pirate Fortress Lookout",
                 "access_rules": [
                   "$mm|Pirate Fortress Sewers Entry"
                 ],
-                "short_name": "PF -> Sewers End",
+                "short_name": "PF -> PF Lookout",
                 "sections": [              
                  {
                     "name": "Dungeons",                  
@@ -12587,11 +12586,11 @@
                 ]
               },
               {
-                "name": "Pirate Fortress Sewers End -> Pirate Fortress",
+                "name": "Pirate Fortress Lookout -> Pirate Fortress",
                 "access_rules": [
                   "$mm|Pirate Fortress Sewers Enter"
                 ],
-                "short_name": "Sewers End -> PF",
+                "short_name": "PF Lookout -> PF",
                 "sections": [              
                  {
                     "name": "Dungeons",
@@ -12941,7 +12940,7 @@
               {
                 "map": "termina_er",
                     "visibility_rules": [
-                      "setting_entrance_overworld"
+                      "setting_entrance_unused_on"
                    ],
                 "x": 290,
                 "y": 215
@@ -13002,7 +13001,7 @@
               {
                 "map": "termina_er",
                     "visibility_rules": [
-                      "setting_entrance_overworld"
+                      "setting_entrance_unused_on"
                    ],
                 "x": 275,
                 "y": 215

@@ -1167,7 +1167,7 @@
           {
             "name": "Lost Woods -> Near Shortcuts Grotto",
             "access_rules": [
-                  "$oot|Lost Woods Boulders"
+                  "$oot|Lost Woods Grotto Generic Entry"
                 ],
             "short_name": "LW -> SC-Grotto",
             "sections": [              
@@ -1725,7 +1725,6 @@
             "map_locations": [
               {
                 "map": "oot_er_exits",
-                "size": 25,
                 "visibility_rules": [
                   "setting_entrance_grotto"
                 ],
@@ -1739,7 +1738,7 @@
             "access_rules": [
                   "$oot|Deku Theater Enter"
                 ],
-            "short_name": "LW -> Theatre",
+            "short_name": "Theatre -> LW",
             "sections": [              
               {
                 "name": "Dungeons",                
@@ -1787,6 +1786,7 @@
             "map_locations": [
               {
                 "map": "oot_er_exits",
+                "size": 25,
                 "visibility_rules": [
                   "setting_entrance_grotto"
                 ],
@@ -6279,6 +6279,7 @@
               },
               {
                 "name": "Interior",
+                "capture_item": true,
                 "capture_item_layout": "tracker_capture_interior",
                 "item_count": 1               
               },
@@ -6538,7 +6539,7 @@
                 "visibility_rules": [
                   "setting_entrance_interior_most"
                 ],
-                "x": 1745,
+                "x": 1775,
                 "y": 470
               }
             ]
@@ -6825,6 +6826,7 @@
               },
               {
                 "name": "overworld",
+                "capture_item": true,
                 "capture_item_layout": "tracker_capture_overworld",
                 "item_count": 1               
               }
@@ -10804,7 +10806,7 @@
                   {
                     "map": "oot_er_exits",
                     "visibility_rules": [
-                      "setting_entrance_overworld"
+                      "setting_entrance_unused_on"
                    ],
                     "x": 1350,
                     "y": 575
@@ -10865,7 +10867,7 @@
                   {
                     "map": "oot_er_exits",
                     "visibility_rules": [
-                      "setting_entrance_overworld"
+                      "setting_entrance_unused_on"
                    ],
                     "x": 1350,
                     "y": 545
@@ -13176,7 +13178,7 @@
                 "access_rules": [
                   "$oot|Zora River Storms Grotto Entry"
                 ],
-                "short_name": "ZR -> ZR Storms",
+                "short_name": "ZR -> ZR Scrub",
                 "sections": [              
                  {
                     "name": "Dungeons",                
@@ -13237,7 +13239,7 @@
                 "access_rules": [
                   "$oot|Zora River Storms Grotto Enter"
                 ],
-                "short_name": "ZR Storms -> ZR",
+                "short_name": "ZR Scrub -> ZR",
                 "sections": [              
                  {
                     "name": "Dungeons",                
@@ -16478,12 +16480,12 @@
                 "capture_item_layout": "tracker_capture_overworld",
                 "item_count": 1               
               },
-                  {
-                   "name": "Warpsongs",                    
-                    "capture_item": true,
-                    "capture_item_layout": "tracker_capture_warp",
-                    "item_count": 1               
-                 }     
+              {
+                "name": "Warpsongs",                    
+                "capture_item": true,
+                "capture_item_layout": "tracker_capture_warp",
+                "item_count": 1               
+             }     
             ],
             "map_locations": [
               {
@@ -16532,12 +16534,12 @@
                 "capture_item_layout": "tracker_capture_overworld",
                 "item_count": 1               
               },
-              {
-                "name": "Warpsongs",                    
-                "capture_item": true,
-                "capture_item_layout": "tracker_capture_warp",
-                "item_count": 1               
-              }   
+                  {
+                   "name": "Warpsongs",                    
+                    "capture_item": true,
+                    "capture_item_layout": "tracker_capture_warp",
+                    "item_count": 1               
+                 }   
         ],
         "map_locations": [
           {
