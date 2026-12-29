@@ -1754,7 +1754,11 @@ function _oot_logic()
 	end
 
 	function can_use_beans()
-		return is_child() and has('MAGIC_BEAN')
+		return (is_child() and has('MAGIC_BEAN')) or setting('ootPreplantedBeans')
+	end
+
+    function can_soil_fairies()
+		return is_child() and can_use_beans() and can_play_storms()
 	end
 
 	function age_sticks()
@@ -2202,7 +2206,7 @@ function _oot_logic()
 	end
 
 	function can_bypass_mido()
-		return setting('Dungeondekutree', 'open') or is_adult() or climb_anywhere() or hookshot_anywhere() or can_move_mido_reqs()
+		return setting('Dungeondekutree', 'open') or is_adult() or climb_anywhere() or hookshot_anywhere() or can_move_mido_reqs() or not soul_npc(SOUL_NPC_MIDO)
 	end
 
 	function met_zelda()
@@ -2988,7 +2992,7 @@ function _oot_logic()
             ["Dodongo Cavern Lobby Scrub"] = function () return business_scrub(31) end,
             ["Dodongo Cavern Enter"] = function () return true end,
             ["Dodongo Cavern Gossip Stone"] = function () return true end,
-            ["Dodongo Cavern Gossip Fairy"] = function () return can_get_gossip_fairy() end,
+            ["Dodongo Cavern Gossip Fairy"] = function () return can_get_gossip_fairy() or can_play_sun() end,
             ["Dodongo Cavern Gossip Big Fairy"] = function () return can_play_storms() end,            
         },
         ["age_change"] = true,
@@ -4863,7 +4867,6 @@ function _oot_logic()
             ["Kakariko Granny Shop"] = function () return has('entrance_interior_kak_witch') end,
             ["Fairy Fountain Magic"] = function () return has('entrance_interior_dm_fairy') end,
             ["Fairy Fountain Double Magic"] = function () return has('entrance_interior_dmc_fairy') end,
-            ["Goron City"] = function () return has('entrance_interior_gc') end,
             ["Darunia Chamber"] = function () return has('entrance_interior_gc_back') end,
             ["Goron City Shortcut"] = function () return has('entrance_interior_gc_sc') end,
             ["Goron Shop"] = function () return has('entrance_interior_gc_shop') end,
@@ -4893,7 +4896,8 @@ function _oot_logic()
             ["Death Mountain"] = function () return has('entrance_overworld_dm_path') end,
             ["Death Mountain Summit"] = function () return has('entrance_overworld_dm_smt') end,
             ["Death Mountain Crater Bottom"] = function () return has('entrance_overworld_dmc_lwr') end,
-            ["Death Mountain Crater Top"] = function () return has('entrance_overworld_dmc_upr') end,
+            ["Death Mountain Crater Top"] = function () return has('entrance_overworld_dmc_upr') end,            
+            ["Goron City"] = function () return has('entrance_overworld_gc') end,
             ["Lake Hylia"] = function () return has('entrance_overworld_lh') end,
             ["Lake Hylia Near Pond"] = function () return has('entrance_overworld_lh_pond') end,
             ["Zora Domain"] = function () return has('entrance_overworld_zd') end,
@@ -5026,7 +5030,7 @@ function _oot_logic()
         },
         ["locations"] = {
             ["Kokiri Forest GS Soil"] = function () return gs_soil() and can_damage_skull() end,
-            ["Kokiri Forest Soil Fairies"] = function () return is_child() and can_use_beans() and can_play_storms() end,
+            ["Kokiri Forest Soil Fairies"] = function () return can_soil_fairies() end,
             ["Kokiri Forest GS Night Adult"] = function () return is_adult() and (can_collect_distance() or (climb_anywhere() and can_damage_skull())) and gs_night() end,
             ["Kokiri Forest Gossip Hint"] = function () return true end,
             ["Kokiri Forest Gossip Fairy"] = function () return can_get_gossip_fairy() end,
@@ -5226,7 +5230,7 @@ function _oot_logic()
             ["Kokiri Forest Storms Grotto Butterfly 2"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Kokiri Forest Storms Grotto Butterfly 3"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Kokiri Forest Storms Grotto Gossip Stone"] = function () return true end,
-            ["Kokiri Forest Storms Grotto Gossip Fairy"] = function () return can_get_gossip_fairy() end,
+            ["Kokiri Forest Storms Grotto Gossip Fairy"] = function () return can_get_gossip_fairy() or can_play_sun() end,
             ["Kokiri Forest Storms Grotto Gossip Big Fairy"] = function () return can_play_storms() end,
         },
         ["age_change"] = false,
@@ -5375,7 +5379,7 @@ function _oot_logic()
             ["Hyrule Field Grotto Open Butterfly 2"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Hyrule Field Grotto Open Butterfly 3"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Hyrule Field Grotto Open Gossip Stone"] = function () return true end,
-            ["Hyrule Field Grotto Open Gossip Fairy"] = function () return can_get_gossip_fairy() end,
+            ["Hyrule Field Grotto Open Gossip Fairy"] = function () return can_get_gossip_fairy() or can_play_sun() end,
             ["Hyrule Field Grotto Open Gossip Big Fairy"] = function () return can_play_storms() end,
         },
         ["age_change"] = false,
@@ -5397,7 +5401,7 @@ function _oot_logic()
             ["Hyrule Field Grotto Southeast Butterfly 2"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Hyrule Field Grotto Southeast Butterfly 3"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Hyrule Field Grotto Southeast Gossip Stone"] = function () return true end,
-            ["Hyrule Field Grotto Southeast Gossip Fairy"] = function () return can_get_gossip_fairy() end,
+            ["Hyrule Field Grotto Southeast Gossip Fairy"] = function () return can_get_gossip_fairy() or can_play_sun() end,
             ["Hyrule Field Grotto Southeast Gossip Big Fairy"] = function () return can_play_storms() end,
         },
         ["age_change"] = false,
@@ -5419,7 +5423,7 @@ function _oot_logic()
             ["Hyrule Field Grotto Market Butterfly 2"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Hyrule Field Grotto Market Butterfly 3"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Hyrule Field Grotto Market Gossip Stone"] = function () return true end,
-            ["Hyrule Field Grotto Market Gossip Fairy"] = function () return can_get_gossip_fairy() end,
+            ["Hyrule Field Grotto Market Gossip Fairy"] = function () return can_get_gossip_fairy() or can_play_sun() end,
             ["Hyrule Field Grotto Market Gossip Big Fairy"] = function () return can_play_storms() end,
         },
         ["age_change"] = false,
@@ -5451,7 +5455,7 @@ function _oot_logic()
             ["Hyrule Field Grotto Near Gerudo Grass 2"] = function () return has_fire() and can_cut_grass() end,
             ["Hyrule Field Grotto Near Gerudo"] = function () return true end,
             ["Hyrule Field Cow Grotto Gossip Stone"] = function () return true end,
-            ["Hyrule Field Cow Grotto Gossip Fairy"] = function () return can_get_gossip_fairy() end,
+            ["Hyrule Field Cow Grotto Gossip Fairy"] = function () return can_get_gossip_fairy() or can_play_sun() end,
             ["Hyrule Field Cow Grotto Gossip Big Fairy"] = function () return can_play_storms() end,
         },
         ["age_change"] = false,
@@ -5489,7 +5493,7 @@ function _oot_logic()
     ["Market Entryway"] = {
         ["exits"] = {
             ["Hyrule Field"] = function () return (is_day() or is_adult()) and not setting('entrance', 'market') end,
-            ["Market"] = function () return not setting('entrance', 'market') end,
+            ["Market"] = function () return not setting('entrance', 'unused_on') end,
             ["Market Pot House"] = function () return rusty_key(RUSTY_POT) and not setting('entrance', 'interior_most') end,
         },
         ["locations"] = {            
@@ -5513,7 +5517,7 @@ function _oot_logic()
             ["RUPEES"] = function () return is_child() end,
         },
         ["exits"] = {
-            ["Market Entryway"] = function () return not setting('entrance', 'market') end,
+            ["Market Entryway"] = function () return not setting('entrance', 'unused_on') end,
             ["Market Grass"] = function () return is_child() and can_cut_grass_no_c_button() end,
             ["Back Alley"] = function () return is_child() and not setting('entrance', 'unused_on') end,
             ["Market Castle Entry"] = function () return not setting('entrance', 'unused_on') end,
@@ -6134,7 +6138,7 @@ function _oot_logic()
         ["exits"] = {
             ["Lost Woods Lost Forest"] = function () return true end,
             ["Lost Woods Bridge"] = function () return can_longshot() or has_hover_boots() or can_ride_bean(BEAN_LOST_WOODS_EARLY) or climb_anywhere() or hookshot_anywhere() end,
-            ["Lost Woods Deep"] = function () return is_child() or can_play_saria() or trick_mido() or hookshot_anywhere() or climb_anywhere() end,
+            ["Lost Woods Deep"] = function () return is_child() or can_play_saria() or trick_mido() or hookshot_anywhere() or climb_anywhere() or not soul_npc(SOUL_NPC_MIDO) end,
             ["Lost Woods Generic Grotto"] = function () return has_explosives_or_hammer() and not setting('entrance', 'grotto') and has_Shovel() end,
             ["Goron City Shortcut"] = function () return not setting('entrance', 'sc') end,
             ["Zora River"] = function () return (can_dive_small() or hookshot_anywhere()) and not setting('entrance', 'sc') end,
@@ -6144,6 +6148,7 @@ function _oot_logic()
             ["Lost Woods Lost West"] = function () return setting('alterLostWoodsExits') end,
         },
         ["locations"] = {
+            ["Lost Woods Grotto Generic Entry"] = function () return has_explosives_or_hammer() and has_Shovel() end,
             ["Lost Woods Target"] = function () return is_child() and (can_use_slingshot() or can_use_bow()) end,
             ["Lost Woods Skull Kid"] = function () return is_child() and can_play_saria() end,
             ["Lost Woods Sell Skull Mask"] = function () return is_child() and can_play_saria() and has('MASK_SKULL') end,
@@ -6152,7 +6157,7 @@ function _oot_logic()
             ["Lost Woods Odd Mushroom"] = function () return soul_grog() and adult_trade(COJIRO) end,
             ["Lost Woods Poacher's Saw"] = function () return adult_trade(ODD_POTION) and soul_npc(SOUL_NPC_KOKIRI) end,
             ["Lost Woods GS Soil Bridge"] = function () return gs_soil() and can_damage_skull() end,
-            ["Lost Woods Bridge Soil Fairies"] = function () return is_child() and can_use_beans() and can_play_storms() end,
+            ["Lost Woods Bridge Soil Fairies"] = function () return can_soil_fairies() end,
             ["Lost Woods Grass 1"] = function () return can_cut_grass() end,
             ["Lost Woods Grass 2"] = function () return can_cut_grass() end,
             ["Lost Woods Grass 3"] = function () return can_cut_grass() end,
@@ -6198,7 +6203,7 @@ function _oot_logic()
             ["Lost Woods Grotto Generic Butterfly 2"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Lost Woods Grotto Generic Butterfly 3"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Lost Woods Grotto Generic Gossip Stone"] = function () return true end,
-            ["Lost Woods Grotto Generic Gossip Fairy"] = function () return can_get_gossip_fairy() end,
+            ["Lost Woods Grotto Generic Gossip Fairy"] = function () return can_get_gossip_fairy() or can_play_sun() end,
             ["Lost Woods Grotto Generic Gossip Big Fairy"] = function () return can_play_storms() end,
         },
         ["age_change"] = false,
@@ -6233,7 +6238,7 @@ function _oot_logic()
         },
         ["exits"] = {
             ["Lost Woods"] = function () return is_child() or can_play_saria() or (climb_anywhere() and has_hover_boots()) or hookshot_anywhere() end,
-            ["Sacred Meadow Entryway"] = function () return not setting('entrance', 'overworld') end,
+            ["Sacred Meadow Entryway"] = function () return not setting('entrance', 'unused_on') end,
             ["Deku Theater"] = function () return not setting('entrance', 'grotto')  end,
             ["Lost Woods Scrub Grotto"] = function () return has_explosives_or_hammer() and not setting('entrance', 'grotto') and has_Shovel() end,
             ["Lost Woods Lost Forest"] = function () return not setting('alterLostWoodsExits') end,
@@ -6246,7 +6251,7 @@ function _oot_logic()
             ["Lost Woods Scrub Near Theater Left"] = function () return is_child() and business_scrub(1) end,
             ["Lost Woods Scrub Near Theater Right"] = function () return is_child() and business_scrub(2) end,
             ["Lost Woods GS Soil Theater"] = function () return gs_soil() and can_damage_skull() end,
-            ["Lost Woods Theatre Soil Fairies"] = function () return is_child() and can_use_beans() and can_play_storms() end,
+            ["Lost Woods Theatre Soil Fairies"] = function () return can_soil_fairies() end,
             ["Lost Woods GS Bean Ride"] = function () return is_adult() and gs_night() and ((can_ride_bean(BEAN_LOST_WOODS_LATE) or climb_anywhere()) and can_damage_skull() or hookshot_anywhere() or (trick('OOT_LOST_WOODS_ADULT_GS') and can_collect_distance() and (can_longshot() or can_use_bow() or has_bombchu() or can_use_din()))) end,
             ["Lost Woods Grass Deep 1"] = function () return can_cut_grass() end,
             ["Lost Woods Grass Deep 2"] = function () return can_cut_grass() end,
@@ -6293,7 +6298,7 @@ function _oot_logic()
             ["RUPEES"] = function () return true end,
         },
         ["exits"] = {
-            ["Lost Woods Deep"] = function () return true end,
+            ["Lost Woods Deep"] = function () return not setting('entrance', 'unused_on') end,
             ["Sacred Meadow"] = function () return is_child() and (can_damage() or can_hammer()) and soul_wolfos() or is_adult() or climb_anywhere() or hookshot_anywhere() end,
             ["Wolfos Grotto"] = function () return hidden_grotto_bomb() and not setting('entrance', 'grotto') and has_Shovel() end,
         },
@@ -6546,7 +6551,7 @@ function _oot_logic()
     ["Kakariko Potion Shop Junction"] = {
         ["exits"] = {
             ["Kakariko Potion Shop"] = function () return true end,
-            ["Kakariko Potion Shop Back"] = function () return is_adult() or climb_anywhere() end,
+            ["Kakariko Potion Shop Back"] = function () return (is_adult() or climb_anywhere() or not soul_npc(SOUL_NPC_CARPENTERS)) and not setting('entrance', 'interior_extra') end,
         },
         ["age_change"] = true,
     },
@@ -6679,7 +6684,7 @@ function _oot_logic()
             ["Kakariko Grotto Butterfly 2"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Kakariko Grotto Butterfly 3"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Kakariko Grotto Gossip Stone"] = function () return true end,
-            ["Kakariko Grotto Gossip Fairy"] = function () return can_get_gossip_fairy() end,
+            ["Kakariko Grotto Gossip Fairy"] = function () return can_get_gossip_fairy() or can_play_sun() end,
             ["Kakariko Grotto Gossip Big Fairy"] = function () return can_play_storms() end,
         },
         ["age_change"] = false,
@@ -6697,8 +6702,8 @@ function _oot_logic()
         ["exits"] = {
             ["Kakariko"] = function () return not setting('entrance', 'unused_on') end,
             ["Graveyard Royal Tomb"] = function () return (can_play_zelda() and setting('SongeventOot', 'false')) or (setting('SongeventOot', 'true') and (can_play_zelda() and has('SONG_TOMB_ZELDA')) or (can_play_epona() and has('SONG_TOMB_EPONA')) or (can_play_saria() and has('SONG_TOMB_SARIA')) or (can_play_sun() and has('SONG_TOMB_SUN')) or (can_play_time() and has('SONG_TOMB_TIME')) or (can_play_storms() and has('SONG_TOMB_STORMS')) or (can_play_tp_forest() and has('SONG_TOMB_MINUET')) or (can_play_tp_fire() and has('SONG_TOMB_BOLERO')) or (can_play_tp_water() and has('SONG_TOMB_SERENADE')) or (can_play_tp_spirit() and has('SONG_TOMB_REQUIEM')) or (can_play_tp_shadow() and has('SONG_TOMB_NOCTURNE')) or (can_play_tp_light() and has('SONG_TOMB_PRELUDE')) or (can_play_healing() and has('SONG_TOMB_HEALING')) or (can_play_soaring() and has('SONG_TOMB_SOARING')) or (can_play_sonata() and has('SONG_TOMB_SONATA')) or (can_play_lullaby_half() and has('SONG_TOMB_HALFLULLABY')) or (can_play_lullaby() and has('SONG_TOMB_LULLABY')) or (can_play_bossanova() and has('SONG_TOMB_BOSSANOVA')) or (can_play_elegy() and has('SONG_TOMB_ELEGY')) or (can_play_oath() and has('SONG_TOMB_OATH'))) and not setting('entrance', 'grotto') end,
-            ["Graveyard Shield Grave"] = function () return (is_adult() or is_night()) and not setting('entrance', 'grotto') end,
-            ["Graveyard ReDead Grave"] = function () return (is_adult() or is_night()) and not setting('entrance', 'grotto') end,
+            ["Graveyard Shield Grave"] = function () return (is_adult() or is_night() or not soul_npc(SOUL_NPC_BOMBERS)) and not setting('entrance', 'grotto') end,
+            ["Graveyard ReDead Grave"] = function () return (is_adult() or is_night() or not soul_npc(SOUL_NPC_BOMBERS)) and not setting('entrance', 'grotto') end,
             ["Dampe Grave"] = function () return is_adult() and has_Shovel() and not setting('entrance', 'grotto') end,
             ["Dampe House"] = function () return (is_adult() or is_dusk()) and rusty_key(RUSTY_GRAVEYARD) and not setting('entrance', 'interior_most') end,
             ["Graveyard Upper"] = function () return climb_anywhere() or hookshot_anywhere() end,
@@ -6709,7 +6714,7 @@ function _oot_logic()
             ["Graveyard Crate HP"] = function () return can_ride_bean(BEAN_GRAVEYARD) or can_longshot() or climb_anywhere() or hookshot_anywhere() end,
             ["Graveyard Crate"] = function () return can_ride_bean(BEAN_GRAVEYARD) or can_longshot() or climb_anywhere() or hookshot_anywhere() end,
             ["Graveyard GS Soil"] = function () return gs_soil() and can_damage_skull() end,
-            ["Graveyard Soil Fairies"] = function () return is_child() and can_use_beans() and can_play_storms() end,
+            ["Graveyard Soil Fairies"] = function () return can_soil_fairies() end,
             ["Graveyard GS Wall"] = function () return is_child() and gs_night() and (can_collect_distance() or (climb_anywhere() and (has_ranged_weapon() or has_explosives() or can_use_din()))) end,
             ["Graveyard Grass 01"] = function () return can_cut_grass() end,
             ["Graveyard Grass 02"] = function () return can_cut_grass() end,
@@ -6859,7 +6864,7 @@ function _oot_logic()
         },
         ["exits"] = {
             ["Goron City"] = function () return not setting('entrance', 'unused_on') end,
-            ["Dodongo Cavern"] = function () return (has_bombflowers() or is_adult() or (trick('OOT_DC_BOULDER') and hookshot_anywhere()) or time_travel_at_will() or setting('Dungeondodongo', 'open')) and not setting('entrance', 'dungeon_major') end,
+            ["Dodongo Cavern"] = function () return (has_explosives() or has_bombflowers() or is_adult() or (trick('OOT_DC_BOULDER') and hookshot_anywhere()) or time_travel_at_will() or setting('Dungeondodongo', 'open')) and not setting('entrance', 'dungeon_major') end,
             ["Kakariko Trail Start"] = function () return not setting('entrance', 'overworld') end,
             ["Death Mountain Summit"] = function () return event('BOULDER_DEATH_MOUNTAIN') or can_ride_bean(BEAN_DEATH_MOUNTAIN) or climb_anywhere() or hookshot_anywhere() end,
             ["Death Mountain Storms Grotto"] = function () return hidden_grotto_storms() and not setting('entrance', 'grotto') and has_Shovel() end,
@@ -6872,13 +6877,13 @@ function _oot_logic()
             ["Death Mountain Trail Lower Rocks"] = function () return true end,
             ["Death Mountain Trail GS Entrance"] = function () return gs() and (has_explosives() or (can_hammer() and (can_use_sticks() or can_use_sword_master() or can_use_sword_gilded() or (age_sword_adult() and has('SWORD_BIGGORON')) or has_ranged_weapon() or can_use_din()))) end,
             ["Death Mountain Trail GS Soil"] = function () return gs_soil() and has_bombflowers() and can_damage_skull() end,
-            ["Death Mountain Trail Soil Fairies"] = function () return is_child() and can_use_beans() and can_play_storms() end,
+            ["Death Mountain Trail Soil Fairies"] = function () return can_soil_fairies() and (has_bombflowers() or has_explosives() or setting('Dungeondodongo', 'open')) end,
             ["Death Mountain Trail GS Above Dodongo"] = function () return gs_night() and is_adult() and (can_hammer() or (trick('OOT_DMT_RED_ROCK_GS') and can_use_sword())) end,
             ["Death Mountain Trail Rupee Upper"] = function () return is_child() and event('BOULDER_DEATH_MOUNTAIN') end,
             ["Death Mountain Trail Rupee Lower"] = function () return is_child() and has_explosives_or_hammer() end,
             ["Death Mountain Trail Child Boulder"] = function () return is_child() and has_explosives_or_hammer() end,
             ["Death Mountain Trail Boulder"] = function () return has_explosives_or_hammer() end,
-            ["Dodongo Cavern Entry"] = function () return (has_bombflowers() or is_adult() or (trick('OOT_DC_BOULDER') and hookshot_anywhere()) or time_travel_at_will() or setting('Dungeondodongo', 'open')) end,
+            ["Dodongo Cavern Entry"] = function () return has_explosives() or has_bombflowers() or is_adult() or (trick('OOT_DC_BOULDER') and hookshot_anywhere()) or time_travel_at_will() or setting('Dungeondodongo', 'open') end,
             ["Death Mountain Storms Grotto Entry"] = function () return hidden_grotto_storms() and has_Shovel() end,
             ["Death Mountain Cow Grotto Entry"] = function () return has_explosives_or_hammer() and has_Shovel() end,
             ["Death Mountain Trail Big Fairy"] = function () return can_play_sun() end,
@@ -6944,7 +6949,7 @@ function _oot_logic()
             ["Death Mountain Trail Grotto Butterfly 2"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Death Mountain Trail Grotto Butterfly 3"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Death Mountain Trail Grotto Gossip Stone"] = function () return true end,
-            ["Death Mountain Trail Grotto Gossip Fairy"] = function () return can_get_gossip_fairy() end,
+            ["Death Mountain Trail Grotto Gossip Fairy"] = function () return can_get_gossip_fairy() or can_play_sun() end,
             ["Death Mountain Trail Grotto Gossip Big Fairy"] = function () return can_play_storms() end,
         },
         ["age_change"] = false,
@@ -6995,7 +7000,7 @@ function _oot_logic()
         },
         ["exits"] = {
             ["Lost Woods"] = function () return not setting('entrance', 'sc') end,
-            ["Goron City"] = function () return (event('GORON_CITY_SHORTCUT') or climb_anywhere() or hookshot_anywhere()) and not setting('entrance', 'sc') end,
+            ["Goron City"] = function () return event('GORON_CITY_SHORTCUT') or climb_anywhere() or hookshot_anywhere() end,
         },
         ["age_change"] = true,
     },
@@ -7021,7 +7026,7 @@ function _oot_logic()
             ["Goron City Maze Left"] = function () return can_hammer() or can_lift_silver() or climb_anywhere() or hookshot_anywhere() end,
             ["Goron City Maze Boulders"] = function () return has_explosives_or_hammer() end,
             ["Goron City Maze Gossip Stone"] = function () return has_explosives_or_hammer() or can_lift_silver() or climb_anywhere() or hookshot_anywhere() end,
-            ["Goron City Maze Gossip Fairy"] = function () return (has_explosives_or_hammer() or can_lift_silver() or climb_anywhere() or hookshot_anywhere()) and can_get_gossip_fairy() end,
+            ["Goron City Maze Gossip Fairy"] = function () return (has_explosives_or_hammer() or can_lift_silver() or climb_anywhere() or hookshot_anywhere()) and can_get_gossip_fairy() or can_play_sun() end,
             ["Goron City Maze Gossip Big Fairy"] = function () return (has_explosives_or_hammer() or can_lift_silver() or climb_anywhere() or hookshot_anywhere()) and can_play_storms() end,
             ["Goron City Silver Boulders"] = function () return can_lift_silver() end,
             ["Goron City Shortcut Boulders"] = function () return has_explosives_or_hammer() or has_bombflowers() end,
@@ -7041,7 +7046,7 @@ function _oot_logic()
             ["Goron Shop Entry"] = function () return (has_bombflowers() and (is_child() or time_travel_at_will() or (is_adult() and soul_goron_child())) or (can_use_bow() and soul_goron_child() and (is_adult() or time_travel_at_will())) or ((can_use_din() or event('DARUNIA_TORCH')) and (is_child() or time_travel_at_will())) or (has_blue_fire_arrows_mudwall() and (is_child() or time_travel_at_will()))) end,
             ["Goron City Pot Medigoron Room"] = function () return has_bombflowers() or can_hammer() or has_blue_fire_arrows_mudwall() end,
             ["Goron City Medigoron Gossip Stone"] = function () return has_bombflowers() or can_hammer() or has_blue_fire_arrows_mudwall() end,
-            ["Goron City Medigoron Gossip Fairy"] = function () return (has_bombflowers() or can_hammer() or has_blue_fire_arrows_mudwall()) and can_get_gossip_fairy() end,
+            ["Goron City Medigoron Gossip Fairy"] = function () return (has_bombflowers() or can_hammer() or has_blue_fire_arrows_mudwall()) and can_get_gossip_fairy() or can_play_sun() end,
             ["Goron City Medigoron Gossip Big Fairy"] = function () return (has_bombflowers() or can_hammer() or has_blue_fire_arrows_mudwall()) and can_play_storms() end,
         },
         ["age_change"] = true,
@@ -7158,7 +7163,7 @@ function _oot_logic()
         },
         ["locations"] = {
             ["Zora River Bean Seller"] = function () return is_child() and can_use_wallet(1) and soul_bean_salesman() end,
-            ["Bean Seller Soil Fairies"] = function () return is_child() and can_use_beans() and can_play_storms() end,
+            ["Bean Seller Soil Fairies"] = function () return can_soil_fairies() end,
             ["Zora River HP Pillar"] = function () return is_child() or has_hover_boots() or climb_anywhere() or hookshot_anywhere() or glitch_megaflip() end,
             ["Zora River HP Platform"] = function () return is_child() or has_hover_boots() or climb_anywhere() or hookshot_anywhere() or glitch_megaflip() end,
             ["Zora River Frogs Storms"] = function () return is_child() and can_play_storms() end,
@@ -7262,7 +7267,7 @@ function _oot_logic()
             ["Zora River Grotto Butterfly 2"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Zora River Grotto Butterfly 3"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Zora River Grotto Gossip Stone"] = function () return true end,
-            ["Zora River Grotto Gossip Fairy"] = function () return can_get_gossip_fairy() end,
+            ["Zora River Grotto Gossip Fairy"] = function () return can_get_gossip_fairy() or can_play_sun() end,
             ["Zora River Grotto Gossip Big Fairy"] = function () return can_play_storms() end,
         },
         ["age_change"] = true,
@@ -7320,7 +7325,7 @@ function _oot_logic()
             ["Zora Domain Grotto Entry"] = function () return hidden_grotto_storms() and has_Shovel() end,
             ["Zora Domain Hive Front 2"] = function () return is_child() and break_hive_high() end,
             ["Zora Domain Gossip Stone"] = function () return true end,
-            ["Zora Domain Gossip Fairy"] = function () return can_get_gossip_fairy() end,
+            ["Zora Domain Gossip Fairy"] = function () return can_get_gossip_fairy() or can_play_sun() end,
             ["Zora Domain Gossip Big Fairy"] = function () return can_play_storms() end,
             ["Zora Domain Shortcut Entry"] = function () return is_child() and (can_dive_small() or longshot_anywhere() or (trick('OOT_LAKE_SHORTCUT') and hookshot_anywhere())) end,
         },
@@ -7414,7 +7419,7 @@ function _oot_logic()
             ["Lake Hylia GS Lab Wall"] = function () return is_child() and gs_night() and (can_collect_distance() or (trick('OOT_LAB_WALL_GS') and (can_use_sword() or can_use_sticks())) or (time_travel_at_will() and (scarecrow_hookshot() or hookshot_anywhere() or can_ride_bean(BEAN_LAKE_HYLIA)) and (has_explosives_or_hammer() or can_use_din() or can_use_slingshot()))) end,
             ["Lake Hylia GS Island"] = function () return is_child() and gs_night() and can_damage_skull() and (can_swim() or (has_iron_boots() and can_longshot()) or (time_travel_at_will() and (scarecrow_longshot() or hookshot_anywhere() or climb_anywhere() or has_ice_arrow_platforms()))) end,
             ["Lake Hylia GS Soil"] = function () return gs_soil() and can_damage_skull() end,
-            ["Lake Hylia Soil Fairies"] = function () return is_child() and can_use_beans() and can_play_storms() end,
+            ["Lake Hylia Soil Fairies"] = function () return can_soil_fairies() end,
             ["Lake Hylia GS Big Tree"] = function () return is_adult() and gs_night() and (can_longshot() or (climb_anywhere() and can_damage_skull())) end,
             ["Lake Hylia Island Big Fairy"] = function () return can_play_sun() and (is_child() and (can_swim() or (has_iron_boots() and longshot_anywhere())) or (is_adult() and (lake_water_control() and can_swim() or scarecrow_longshot() or hookshot_anywhere() or climb_anywhere()or has_ice_arrow_platforms()))) end,
             ["Lake Hylia Pot 1"] = function () return is_child() end,
@@ -7717,7 +7722,7 @@ function _oot_logic()
             ["Death Mountain Crater Generic Grotto Entry"] = function () return has_explosives_or_hammer() and has_Shovel() end,
             ["Death Mountain Crater Scrub Child"] = function () return is_child() and business_scrub(14) end,
             ["Death Mountain Crater Gossip Stone"] = function () return has_explosives_or_hammer() end,
-            ["Death Mountain Crater Gossip Fairy"] = function () return has_explosives_or_hammer() and can_get_gossip_fairy() end,
+            ["Death Mountain Crater Gossip Fairy"] = function () return has_explosives_or_hammer() and can_get_gossip_fairy() or can_play_sun() end,
             ["Death Mountain Crater Gossip Big Fairy"] = function () return has_explosives_or_hammer() and can_play_storms() end,
         },
         ["age_change"] = true,
@@ -7795,7 +7800,7 @@ function _oot_logic()
             ["Death Mountain Crater Adult Rocks"] = function () return is_adult() end,
             ["Death Mountain Crater to Temple"] = function () return is_adult() or setting('fireChild', 'true') end,
             ["Death Mountain Crater GS Soil"] = function () return gs_soil() and can_damage_skull() end,
-            ["Death Mountain Crater Soil Fairies"] = function () return is_child() and can_use_beans() and can_play_storms() end,
+            ["Death Mountain Crater Soil Fairies"] = function () return can_soil_fairies() end,
         },
         ["age_change"] = true,
     },
@@ -7822,9 +7827,9 @@ function _oot_logic()
             ["Death Mountain Crater Grotto Butterfly 1"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Death Mountain Crater Grotto Butterfly 2"] = function () return can_use_sticks() and soul_butterfly() end,
             ["Death Mountain Crater Grotto Butterfly 3"] = function () return can_use_sticks() and soul_butterfly() end,
-            ["Death Mountain Crater Gossip Stone"] = function () return true end,
-            ["Death Mountain Crater Gossip Fairy"] = function () return can_get_gossip_fairy() end,
-            ["Death Mountain Crater Gossip Big Fairy"] = function () return can_play_storms() end,
+            ["Death Mountain Crater Grotto Gossip Stone"] = function () return true end,
+            ["Death Mountain Crater Grotto Gossip Fairy"] = function () return can_get_gossip_fairy() or can_play_sun() end,
+            ["Death Mountain Crater Grotto Gossip Big Fairy"] = function () return can_play_storms() end,
         },
         ["age_change"] = false,
     },
@@ -7875,7 +7880,7 @@ function _oot_logic()
             ["Gerudo Valley Crate HP"] = function () return is_child() and soul_cucco() or can_longshot() or climb_anywhere() end,
             ["Gerudo Valley Waterfall HP"] = function () return (is_child() and soul_cucco()) or can_swim() or can_longshot() or (has_iron_boots() and can_hookshot()) or has_ice_arrow_platforms() end,
             ["Gerudo Valley GS Soil"] = function () return gs_soil() and can_damage_skull() end,
-            ["Gerudo Valley Soil Fairies"] = function () return is_child() and can_use_beans() and can_play_storms() end,
+            ["Gerudo Valley Soil Fairies"] = function () return can_soil_fairies() end,
             ["Gerudo Valley GS Wall"] = function () return is_child() and gs_night() and (can_collect_distance() or (climb_anywhere() and (can_use_sword_master() or (age_sword_adult() and has('SWORD_BIGGORON')) or has_explosives() or can_use_din() or can_use_sticks() or can_use_slingshot()))) end,
             ["Gerudo Valley Cow"] = function () return is_child() and can_play_epona() and soul_cow() end,
             ["Gerudo Valley Crate Ledge"] = function () return is_child() and soul_cucco() or can_longshot() or climb_anywhere() end,
@@ -8189,7 +8194,7 @@ function _oot_logic()
             ["Desert Colossus Silver Boulder"] = function () return can_lift_silver() end,
             ["Desert Colossus HP"] = function () return can_ride_bean(BEAN_DESERT_COLOSSUS) end,
             ["Desert Colossus GS Soil"] = function () return gs_soil() and can_damage_skull() end,
-            ["Desert Colossus Soil Fairies"] = function () return is_child() and can_use_beans() and can_play_storms() end,
+            ["Desert Colossus Soil Fairies"] = function () return can_soil_fairies() end,
             ["Desert Colossus GS Tree"] = function () return is_adult() and gs_night() and (can_collect_distance() or (climb_anywhere() and (has_explosives() or has_ranged_weapon() or can_use_din()))) end,
             ["Desert Colossus GS Plateau"] = function () return is_adult() and gs_night() and (can_collect_distance() and trick('OOT_COLOSSUS_GS_NO_BEAN') or (can_ride_bean(BEAN_DESERT_COLOSSUS) and can_damage_skull())) end,
             ["Desert Colossus Wonder Item Oasis 1"] = function () return can_use_bow() or can_use_slingshot() end,
@@ -9752,7 +9757,7 @@ function _oot_logic()
             ["MQ Dodongo Cavern Lobby Scrub Back"] = function () return business_scrub(29) end,
             ["MQ Dodongo Cavern Lobby Boulders"] = function () return has_explosives_or_hammer() end,
             ["Dodongo Cavern Gossip Stone"] = function () return true end,
-            ["Dodongo Cavern Gossip Fairy"] = function () return can_get_gossip_fairy() end,
+            ["Dodongo Cavern Gossip Fairy"] = function () return can_get_gossip_fairy() or can_play_sun() end,
             ["Dodongo Cavern Gossip Big Fairy"] = function () return can_play_storms() end,
         },
         ["age_change"] = true,
@@ -9884,7 +9889,7 @@ function _oot_logic()
             ["Dodongo Cavern Vanilla Bomb Bag Room Lower"] = function () return event('MQ_DC_CLEAR_LARVAE_ROOM') end,
         },
         ["locations"] = {
-            ["MQ Dodongo Cavern Larvae Room Chest"] = function () return event('MQ_DC_CLEAR_LARVAE_ROOM') end,
+            ["MQ Dodongo Cavern Larvae Room Chest"] = function () return soul_enemy(SOUL_ENEMY_GOHMA_LARVA) and can_damage() end,
             ["MQ Dodongo Cavern GS Larve Room"] = function () return gs() and can_damage_skull() end,
             ["MQ Dodongo Cavern Larve Room Large Crate 1"] = function () return true end,
             ["MQ Dodongo Cavern Larve Room Large Crate 2"] = function () return true end,
@@ -12218,8 +12223,6 @@ function _oot_logic()
             ["Jabu-Jabu Back Forked Paths After Right 2 Web"] = function () return event('JABU_MQ_BACK_FIRE_WEB') end,
         },
         ["locations"] = {
-            ["MQ Jabu-Jabu Back Forked Paths Main Room Small Crate 1"] = function () return true end,
-            ["MQ Jabu-Jabu Back Forked Paths Main Room Small Crate 2"] = function () return true end,
             ["MQ Jabu-Jabu Forked Path Boulders"] = function () return has_explosives_or_hammer() end,
         },
         ["age_change"] = true,
@@ -12296,7 +12299,9 @@ function _oot_logic()
         ["exits"] = {
             ["Jabu-Jabu Back Forked Paths"] = function () return true end,
         },
-        ["locations"] = {
+        ["locations"] = {            
+            ["MQ Jabu-Jabu Back Forked Paths Main Room Small Crate 1"] = function () return true end,
+            ["MQ Jabu-Jabu Back Forked Paths Main Room Small Crate 2"] = function () return true end,
             ["MQ Jabu-Jabu GS Back"] = function () return gs() and (climb_anywhere() and (can_hammer() or can_use_mask_blast()) or (has_explosives() and can_collect_distance())) end,
         },
         ["age_change"] = true,

@@ -2479,7 +2479,7 @@ function _mm_logic()
     logic = {
     ["Ancient Castle of Ikana"] = {
         ["exits"] = {
-            ["Ikana Castle Exterior"] = function () return true end,
+            ["Ikana Castle Exterior"] = function () return not setting('entrance', 'ic') end,
             ["Ancient Castle of Ikana Interior"] = function ()  return true end,
         },
         ["age_change"] = false,
@@ -2891,7 +2891,7 @@ function _mm_logic()
     ["Beneath The Well End"] = {
         ["exits"] = {
             ["Beneath The Well Sun Block"] = function () return (setting('beneathWell', 'open') or can_use_light_arrows()) end,
-            ["Ikana Castle Exterior"] = function () return not setting('entrance', 'btw') and not setting('entrance', 'ic') end,
+            ["Ikana Castle Exterior"] = function () return not setting('entrance', 'btw') end,
         },
         ["locations"] = {
             ["BTW End"] = function () return true end,
@@ -3049,7 +3049,7 @@ function _mm_logic()
     },
     ["Great Bay Temple Red Pipe 1"] = {
         ["events"] = {
-            ["GB_PIPE_RED"] = function () return soul_octorok() and can_use_ice_arrows() or short_hook_anywhere() or (has_hover_boots() and has_mask_bunny() and has_weapon() and trick('MM_GBT_RED1_HOVERS')) end,
+            ["GB_PIPE_RED"] = function () return (soul_octorok() and can_use_ice_arrows()) or short_hook_anywhere() or (has_hover_boots() and has_mask_bunny() and has_weapon() and trick('MM_GBT_RED1_HOVERS')) end,
         },
         ["exits"] = {
             ["Great Bay Temple Central Room"] = function () return underwater_walking() or hookshot_anywhere() end,
@@ -3099,7 +3099,7 @@ function _mm_logic()
     },
     ["Great Bay Temple Red Pipe 2"] = {
         ["events"] = {
-            ["GB_PIPE_RED2"] = function () return soul_enemy(SOUL_ENEMY_CHUCHU) and can_use_ice_arrows() or short_hook_anywhere() end,
+            ["GB_PIPE_RED2"] = function () return (soul_enemy(SOUL_ENEMY_CHUCHU) and can_use_ice_arrows()) or short_hook_anywhere() or FD_everywhere() end,
             ["MAGIC"] = function () return true end,
         },
         ["exits"] = {
@@ -3654,12 +3654,14 @@ function _mm_logic()
     },
     ["ENTRANCE RANDOMIZER"] = {
         ["exits"] = {
-            ["Owl Clock Great Bay"] = function () return has('entrance_owl_bay') end,
+            ["Owl Great Bay"] = function () return has('entrance_owl_bay') end,
+            ["Owl Clock Town"] = function () return has('entrance_owl_town') end,
             ["OWL Zora Cape"] = function () return has('entrance_owl_cape') end,
             ["Owl Ikana"] = function () return has('entrance_owl_ikana') end,
             ["Owl Milk Road"] = function () return has('entrance_owl_milk') end,
             ["Owl Mountain"] = function () return has('entrance_owl_mtn') end,
             ["Owl Snowhead"] = function () return has('entrance_owl_snow') end,
+            ["Owl Woodfall"] = function () return has('entrance_owl_wood') end,
             ["Owl Stone Tower"] = function () return has('entrance_owl_stone') end,
             ["Owl Swamp"] = function () return has('entrance_owl_swmp') end,
             ["Woodfall Temple"] = function () return has('entrance_dungeon_woodfall') end,
@@ -3761,7 +3763,7 @@ function _mm_logic()
             ["Sakon Hideout"] = function () return has('entrance_interior_ic_hide') end,
             ["Music Box House"] = function () return has('entrance_interior_ic_music') end,
             ["Ghost Hut"] = function () return has('entrance_interior_ic_poe') end,
-            ["Spring Water Cave"] = function () return has('entrance_interior_ic_spring') end,
+            ["Ikana Spring Water Cave"] = function () return has('entrance_interior_ic_spring') end,
             ["Deku Palace Front"] = function () return has('entrance_overworld_dp') end,
             ["Swamp Front"] = function () return has('entrance_overworld_ss') end,
             ["Swamp Back"] = function () return has('entrance_overworld_ss_back') end,
@@ -3800,6 +3802,7 @@ function _mm_logic()
             ["Road to Ikana Front"] = function () return has('entrance_overworld_ic_path_front') end,
             ["Road to Ikana Top"] = function () return has('entrance_overworld_ic_path_upr') end,
             ["Ikana Graveyard"] = function () return has('entrance_overworld_igy') end,
+            ["Ikana Castle Exterior"] = function () return has('entrance_overworld_castle') end,
             ["Stone Tower"] = function () return has('entrance_overworld_st') end,
             ["Stone Tower Top Inverted"] = function () return has('entrance_overworld_st_inv') end,
         },
@@ -4247,7 +4250,7 @@ function _mm_logic()
             ["Stock Pot Inn"] = function () return rusty_key(RUSTY_INN) and not setting('entrance', 'Interior_extra') end,
             ["Clock Town East SPI Roof"] = function () return has('MASK_DEKU') or short_hook_anywhere() or has_hover_boots() or event('SPI_ROOF_FARORE') end,
             ["Milk Bar"] = function () return has('MASK_ROMANI') and rusty_key(RUSTY_MILKBAR) and not setting('entrance', 'interior_most') end,
-            ["Astral Observatory Passage"] = function () return (event('BOMBER_CODE') or event('GUESS_BOMBER') or trick('MM_BOMBER_BACKFLIP') or short_hook_anywhere()) and not setting('entrance', 'Interior_extra') end,
+            ["Astral Observatory Passage"] = function () return (event('BOMBER_CODE') or event('GUESS_BOMBER') or trick('MM_BOMBER_BACKFLIP') or short_hook_anywhere() or not soul_npc(SOUL_NPC_BOMBERS)) and not setting('entrance', 'Interior_extra') end,
             ["Clock Town East Postbox"] = function () return true end,
         },
         ["locations"] = {
@@ -5423,7 +5426,7 @@ function _mm_logic()
             ["Tourist Information"] = function () return rusty_key(RUSTY_TOURIST) and not setting('entrance', 'Interior_extra')end,
             ["Swamp Back"] = function () return (event('BOAT_RIDE') or has_arrows() or can_hookshot_short() or can_use_din()) and (has('MASK_DEKU') or has_hover_boots() or can_use_nayru() or is_adult()) or is_swamp_cleared() or has_mask_zora() end,
             ["Swamp Potion Shop"] = function () return rusty_key(RUSTY_POTION) and not setting('entrance', 'interior_most') end,
-            ["Woods of Mystery"] = function () return not setting('entrance', 'overworld') end,
+            ["Woods of Mystery"] = function () return not setting('entrance', 'unused_on') end,
             ["Owl Swamp"] = function () return true end,
         },
         ["locations"] = {
@@ -5621,7 +5624,7 @@ function _mm_logic()
     },
     ["Woods of Mystery Lost"] = {
         ["exits"] = {
-            ["Swamp Front"] = function () return not setting('entrance', 'overworld') end,
+            ["Swamp Front"] = function () return not setting('entrance', 'unused_on') end,
         },
         ["age_change"] = false,
     },
@@ -6677,7 +6680,7 @@ function _mm_logic()
         ["exits"] = {
             ["Snowhead Entrance"] = function () return can_lullaby() and has_mask_goron() or blizzard_stopped() or has_iron_boots() or setting('DungeonSH', 'open') end,
             ["Snowhead Temple"] = function () return not setting('entrance', 'dungeon_major') end,
-            ["Snowhead Near Fairy Fountain"] = function () return blizzard_stopped() or has_iron_boots() end,
+            ["Snowhead Near Fairy Fountain"] = function () return blizzard_stopped() or has_iron_boots() or not soul_NPC(SOUL_NPC_BIGGORON) end,
         },
         ["age_change"] = false,
     },
@@ -6692,7 +6695,7 @@ function _mm_logic()
             ["Snowhead Fairy Fountain"] = function () return not setting('entrance', 'interior_most') end,
         },
         ["locations"] = {
-            ["Snowhead Back"] = function () return (blizzard_stopped() or has_iron_boots()) end,
+            ["Snowhead Back"] = function () return blizzard_stopped() or has_iron_boots() or not soul_NPC(SOUL_NPC_BIGGORON) end,
             ["Snowhead Big Snowball 1"] = function () return (blizzard_stopped() or has_iron_boots()) and is_winter() and can_break_snowballs() end,
             ["Snowhead Big Snowball 2"] = function () return (blizzard_stopped() or has_iron_boots()) and is_winter() and can_break_snowballs() end,
             ["Snowhead Big Snowball 3"] = function () return (blizzard_stopped() or has_iron_boots()) and is_winter() and can_break_snowballs() end,
@@ -7027,6 +7030,7 @@ function _mm_logic()
             ["Great Bay Coast Pot Ledge 1"] = function () return can_hookshot() or short_hook_anywhere() end,
             ["Great Bay Coast Pot Ledge 2"] = function () return can_hookshot() or short_hook_anywhere() end,
             ["Great Bay Coast Pot Ledge 3"] = function () return can_hookshot() or short_hook_anywhere() end,
+            ["Great Bay Coast Ledge Soil"] = function () return (can_hookshot() or short_hook_anywhere()) and has_bugs() end,
             ["Great Bay Coast Pot 01"] = function () return can_swim() or can_use_ice_arrows() end,
             ["Great Bay Coast Pot 02"] = function () return can_swim() or can_use_ice_arrows() end,
             ["Great Bay Coast Pot 03"] = function () return can_swim() or can_use_ice_arrows() end,
@@ -7250,7 +7254,7 @@ function _mm_logic()
             ["Great Bay Coast"] = function () return not setting('entrance', 'interior_most') end,
         },
         ["locations"] = {
-            ["Fishers Hut Enter"] = function () return has_mask_zora() or can_hookshot_short() end,
+            ["Fishers Hut Enter"] = function () return true end,
            },
         ["age_change"] = false,
     },
@@ -7432,18 +7436,18 @@ function _mm_logic()
     ["Zora Cape Near Hall"] = {
         ["exits"] = {
             ["Zora Cape"] = function () return underwater_walking() or (can_dive_small() and trick('MM_ZORA_HALL_HUMAN')) end,
-            ["Zora Hall Entrance"] = function () return (underwater_walking() or can_dive_small()) and not setting('entrance', 'interior_most') end,
+            ["Zora Hall Entrance"] = function () return (underwater_walking() or can_dive_small()) and not setting('entrance', 'unused_on') end,
             ["SOARING"] = function () return has_mask_zora() and can_play_soaring() end,
             ["WARP_SONGS"] = function () return has_mask_zora() end,
         },
          ["locations"] = {
-            ["Zora Hall Entry"] = function () return (underwater_walking() or can_dive_small()) and not setting('entrance', 'interior_most') end,
+            ["Zora Hall Entry"] = function () return underwater_walking() or can_dive_small() end,
         },
         ["age_change"] = false,
     },
     ["Zora Hall Entrance"] = {
         ["exits"] = {
-            ["Zora Cape Near Hall"] = function () return (underwater_walking() or can_dive_small()) and not setting('entrance', 'interior_most') end,
+            ["Zora Cape Near Hall"] = function () return (underwater_walking() or can_dive_small()) and not setting('entrance', 'unused_on') end,
             ["Zora Hall"] = function () return true end,
         },
         ["locations"] = {
@@ -7454,7 +7458,7 @@ function _mm_logic()
     ["Zora Hall"] = {
         ["exits"] = {
             ["Zora Hall Entrance"] = function () return true end,
-            ["Zora Cape Peninsula"] = function () return not setting('entrance', 'interior_most') end,
+            ["Zora Cape Peninsula"] = function () return not setting('entrance', 'unused_on') end,
             ["Zora Shop"] = function () return rusty_key(RUSTY_ZORA) and not setting('entrance', 'interior_most') end,
             ["Tijo's Room"] = function () return can_enter_zora_door() and rusty_key(RUSTY_TIJO) and not setting('entrance', 'interior_most') end,
             ["Japas' Room"] = function () return can_enter_zora_door() and rusty_key(RUSTY_JAPA) and not setting('entrance', 'interior_most') end,
@@ -7526,7 +7530,7 @@ function _mm_logic()
     ["Zora Cape Peninsula"] = {
         ["exits"] = {
             ["Zora Cape"] = function () return underwater_walking() or can_use_nayru() or trick('MM_ZORA_HALL_HUMAN') end,
-            ["Zora Hall"] = function () return not setting('entrance', 'interior_most') end,
+            ["Zora Hall"] = function () return not setting('entrance', 'unused_on') end,
             ["Great Bay Temple"] = function () return turtle_woken() and can_hookshot() and not setting('entrance', 'dungeon_major') end,
             ["Owl Zora Cape"] = function () return true end,
             ["Zora Cape Water Void"] = function () return true end,
@@ -7800,12 +7804,12 @@ function _mm_logic()
         ["locations"] = {
             ["Beneath The Graveyard HP"] = function () return soul_iron_knuckle() and (has_explosives() or trick_keg_explosives()) and (can_use_lens() or short_hook_anywhere()) and (has_weapon() or has_mask_goron() or has_explosives()) and rusty_key(RUSTY_GRAVE) end,
             ["Beneath The Graveyard Pot Night 2 Early"] = function () return true end,
-            ["Beneath The Graveyard Pot Night 2 Before Pit 1"] = function () return can_use_lens() end,
-            ["Beneath The Graveyard Pot Night 2 Before Pit 2"] = function () return can_use_lens() end,
-            ["Beneath The Graveyard Pot Night 2 After Pit 1"] = function () return can_use_lens() or short_hook_anywhere() end,
-            ["Beneath The Graveyard Pot Night 2 After Pit 2"] = function () return can_use_lens() or short_hook_anywhere() end,
-            ["Beneath The Graveyard Pot Night 2 After Pit 3"] = function () return can_use_lens() or short_hook_anywhere() end,
-            ["Beneath The Graveyard Pot Night 2 After Pit 4"] = function () return can_use_lens() or short_hook_anywhere() end,
+            ["Beneath The Graveyard Pot Night 2 Before Pit 1"] = function () return can_use_lens() and rusty_key(RUSTY_GRAVE) end,
+            ["Beneath The Graveyard Pot Night 2 Before Pit 2"] = function () return can_use_lens() and rusty_key(RUSTY_GRAVE) end,
+            ["Beneath The Graveyard Pot Night 2 After Pit 1"] = function () return (can_use_lens() or short_hook_anywhere()) and rusty_key(RUSTY_GRAVE) end,
+            ["Beneath The Graveyard Pot Night 2 After Pit 2"] = function () return (can_use_lens() or short_hook_anywhere()) and rusty_key(RUSTY_GRAVE) end,
+            ["Beneath The Graveyard Pot Night 2 After Pit 3"] = function () return (can_use_lens() or short_hook_anywhere()) and rusty_key(RUSTY_GRAVE) end,
+            ["Beneath The Graveyard Pot Night 2 After Pit 4"] = function () return (can_use_lens() or short_hook_anywhere()) and rusty_key(RUSTY_GRAVE) end,
             ["Beneath The Graveyard Rupee 1"] = function () return true end,
             ["Beneath The Graveyard Rupee 2"] = function () return true end,
             ["Beneath The Graveyard Rupee 3"] = function () return true end,
@@ -7973,7 +7977,7 @@ function _mm_logic()
             ["Music Box House"] = function () return event('IKANA_CURSE_LIFTED') and (has_explosives() or has_mask_stone()) and rusty_key(RUSTY_MUSIC) and not setting('entrance', 'Interior_extra') end,
             ["Ghost Hut"] = function () return not setting('entrance', 'interior_most') end,
             ["Beneath The Well Entrance"] = function () return not setting('entrance', 'btw') end,
-            ["Ikana Castle Entrance"] = function () return not setting('entrance', 'ic') end,
+            ["Ikana Castle Entrance"] = function () return not setting('entrance', 'unused_on') end,
             ["Stone Tower"] = function () return not setting('entrance', 'overworld') end,
             ["Tingle Ikana"] = function () return soul_npc(SOUL_NPC_TINGLE) and has_weapon_range() end,
             ["Owl Ikana"] = function () return true end,
@@ -8031,7 +8035,7 @@ function _mm_logic()
             ["IKANA_CASTLE_LIGHT_ENTRANCE"] = function () return can_activate_crystal() end,
         },
         ["exits"] = {
-            ["Ikana Castle Exterior"] = function () return (has_mirror_shield() and event('IKANA_CASTLE_LIGHT_ENTRANCE') or can_use_light_arrows() or short_hook_anywhere()) and not setting('entrance', 'ic')  end,
+            ["Ikana Castle Exterior"] = function () return (has_mirror_shield() and event('IKANA_CASTLE_LIGHT_ENTRANCE') or can_use_light_arrows() or short_hook_anywhere()) end,
             ["Ikana Canyon"] = function () return true end,
         },
         ["locations"] = {
@@ -8048,8 +8052,8 @@ function _mm_logic()
         },
         ["exits"] = {
             ["Beneath The Well End"] = function () return not setting('entrance', 'btw') end,
-            ["Ikana Castle Entrance"] = function () return (can_use_light_arrows() or short_hook_anywhere()) and not setting('entrance', 'ic') end,
-            ["Ancient Castle of Ikana"] = function () return true end,
+            ["Ikana Castle Entrance"] = function () return can_use_light_arrows() or short_hook_anywhere() end,
+            ["Ancient Castle of Ikana"] = function () return not setting('entrance', 'ic') end,
             ["Ancient Castle of Ikana Roof Exterior"] = function () return short_hook_anywhere() end,
         },
         ["locations"] = {
